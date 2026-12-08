@@ -1,0 +1,2073 @@
+{
+  "side": "c",
+  "apps": [
+    "youtube",
+    "google-drive",
+    "google-docs",
+    "spotify",
+    "discord"
+  ],
+  "flows_ge30": 7502,
+  "elapsed_s": 898.48,
+  "tcnet_256": {
+    "BASE-test": {
+      "flows": 590,
+      "orig_base_lr_f1": 0.9988485335019988,
+      "global_translation_recovery_f1": 0.9988485335019988,
+      "global_translation_gain_pp": 0.0,
+      "nc_base_centroid_f1": 0.9930605330031927,
+      "nc_own_centroid_f1": 0.9942224283703179,
+      "intra_var_trace": 143.57469024658204,
+      "intra_var_per_app": {
+        "youtube": 221.64227294921875,
+        "google-drive": 32.80408477783203,
+        "google-docs": 36.14323425292969,
+        "spotify": 208.98199462890625,
+        "discord": 218.30186462402344
+      },
+      "intra_radius_mean": 11.100645923614502,
+      "inter_margin_mean": 14.844673070415045,
+      "inter_margin_min": 10.08602530876723,
+      "closest_pair": "youtube--spotify",
+      "pair_margins": {
+        "drive_docs": 15.179558072053274,
+        "docs_youtube": 14.04440933849373,
+        "drive_youtube": 14.665004361435901
+      },
+      "fisher_ratio": 0.634800737639565,
+      "min_margin_over_radius": 0.9085980562005981,
+      "silhouette_overall": 0.13899599015712738,
+      "silhouette_balanced": 0.2608114854971063,
+      "silhouette_per_app": {
+        "youtube": 2.068354660877958e-05,
+        "google-drive": 0.5328463315963745,
+        "google-docs": 0.508584201335907,
+        "spotify": 0.11924872547388077,
+        "discord": 0.14335748553276062
+      },
+      "shift_magnitude_mean": 0.0,
+      "shift_magnitude_per_app": {
+        "youtube": 0.0,
+        "google-drive": 0.0,
+        "google-docs": 0.0,
+        "spotify": 0.0,
+        "discord": 0.0
+      },
+      "shift_direction_cosine_mean": 0.0,
+      "shift_direction_cosine_min": 0.0,
+      "procrustes_rel_residual": 5.878414981452806e-07,
+      "centroid_cosine_mean": 0.6919235467910767,
+      "centroid_cosine_per_app": {
+        "youtube": 0.5015353560447693,
+        "google-drive": 0.9471858143806458,
+        "google-docs": 0.9403492212295532,
+        "spotify": 0.5600880980491638,
+        "discord": 0.5104592442512512
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 1.0,
+      "cka_rbf_std": 1.0,
+      "cka_linear_raw": 1.0,
+      "cka_rbf_raw": 1.0,
+      "oracle_39round": {
+        "target_only_lr_f1": 0.9988485335019988,
+        "target_only_mlp_f1": 0.9977027114476155,
+        "base_plus_target_lr_f1": 1.0,
+        "base_plus_target_mlp_f1": 1.0,
+        "target_only_lr_chosen": {
+          "C": 1.0,
+          "class_weight": null
+        }
+      }
+    },
+    "RTT20": {
+      "flows": 576,
+      "orig_base_lr_f1": 0.9988404839575505,
+      "global_translation_recovery_f1": 0.9988404839575505,
+      "global_translation_gain_pp": 0.0,
+      "nc_base_centroid_f1": 0.98651976308742,
+      "nc_own_centroid_f1": 0.990039592377082,
+      "intra_var_trace": 140.6906623840332,
+      "intra_var_per_app": {
+        "youtube": 209.27467346191406,
+        "google-drive": 34.71037292480469,
+        "google-docs": 33.87448501586914,
+        "spotify": 205.5402374267578,
+        "discord": 220.0535430908203
+      },
+      "intra_radius_mean": 10.986802959442139,
+      "inter_margin_mean": 14.88535365224775,
+      "inter_margin_min": 10.95485637297529,
+      "closest_pair": "youtube--spotify",
+      "pair_margins": {
+        "drive_docs": 14.955565068221516,
+        "docs_youtube": 13.865078419965583,
+        "drive_youtube": 14.27138370459649
+      },
+      "fisher_ratio": 0.6480829141926542,
+      "min_margin_over_radius": 0.9970922763806013,
+      "silhouette_overall": 0.1424398422241211,
+      "silhouette_balanced": 0.2615924413315952,
+      "silhouette_per_app": {
+        "youtube": 0.005062071140855551,
+        "google-drive": 0.516727864742279,
+        "google-docs": 0.5205963850021362,
+        "spotify": 0.13019806146621704,
+        "discord": 0.13537782430648804
+      },
+      "shift_magnitude_mean": 3.903311252593994,
+      "shift_magnitude_per_app": {
+        "youtube": 3.2521238327026367,
+        "google-drive": 3.1015803813934326,
+        "google-docs": 3.61133074760437,
+        "spotify": 5.25944185256958,
+        "discord": 4.29207706451416
+      },
+      "shift_direction_cosine_mean": 0.18384239077568054,
+      "shift_direction_cosine_min": -0.03479807451367378,
+      "procrustes_rel_residual": 0.03909962996840477,
+      "centroid_cosine_mean": 0.6629039764404296,
+      "centroid_cosine_per_app": {
+        "youtube": 0.5136597156524658,
+        "google-drive": 0.9279505014419556,
+        "google-docs": 0.9242801666259766,
+        "spotify": 0.49440640211105347,
+        "discord": 0.454223096370697
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 0.9793587658019851,
+      "cka_rbf_std": 0.9798609792662912,
+      "cka_linear_raw": 0.9812947766362106,
+      "cka_rbf_raw": 0.9817654791598052
+    },
+    "RTT50": {
+      "flows": 584,
+      "orig_base_lr_f1": 0.995784852746878,
+      "global_translation_recovery_f1": 0.993984771573604,
+      "global_translation_gain_pp": -0.18000811732740152,
+      "nc_base_centroid_f1": 0.9538140276507165,
+      "nc_own_centroid_f1": 0.965185508511567,
+      "intra_var_trace": 135.13372993469238,
+      "intra_var_per_app": {
+        "youtube": 212.98509216308594,
+        "google-drive": 31.541168212890625,
+        "google-docs": 29.92222023010254,
+        "spotify": 179.9674072265625,
+        "discord": 221.2527618408203
+      },
+      "intra_radius_mean": 10.704267024993896,
+      "inter_margin_mean": 15.129718149636673,
+      "inter_margin_min": 11.484051752337137,
+      "closest_pair": "youtube--discord",
+      "pair_margins": {
+        "drive_docs": 14.35720451197498,
+        "docs_youtube": 13.76632341785248,
+        "drive_youtube": 13.63534946102957
+      },
+      "fisher_ratio": 0.6982359791620468,
+      "min_margin_over_radius": 1.072848026448003,
+      "silhouette_overall": 0.1449022889137268,
+      "silhouette_balanced": 0.2670840844511986,
+      "silhouette_per_app": {
+        "youtube": -0.021542884409427643,
+        "google-drive": 0.5159479975700378,
+        "google-docs": 0.5288956761360168,
+        "spotify": 0.18792511522769928,
+        "discord": 0.12419451773166656
+      },
+      "shift_magnitude_mean": 6.4076104164123535,
+      "shift_magnitude_per_app": {
+        "youtube": 4.153892517089844,
+        "google-drive": 7.305958271026611,
+        "google-docs": 6.6609416007995605,
+        "spotify": 8.103350639343262,
+        "discord": 5.81390905380249
+      },
+      "shift_direction_cosine_mean": 0.19483302533626556,
+      "shift_direction_cosine_min": -0.014762713573873043,
+      "procrustes_rel_residual": 0.08851794898509979,
+      "centroid_cosine_mean": 0.6229412257671356,
+      "centroid_cosine_per_app": {
+        "youtube": 0.48896870017051697,
+        "google-drive": 0.862757682800293,
+        "google-docs": 0.8813222050666809,
+        "spotify": 0.46414685249328613,
+        "discord": 0.4175106883049011
+      },
+      "paired_sessions_for_cka": 199,
+      "cka_linear_std": 0.972155496929756,
+      "cka_rbf_std": 0.9755153936506393,
+      "cka_linear_raw": 0.9749761831959752,
+      "cka_rbf_raw": 0.9781053888751748
+    },
+    "RTT100": {
+      "flows": 574,
+      "orig_base_lr_f1": 0.9782726211716681,
+      "global_translation_recovery_f1": 0.9928277035612867,
+      "global_translation_gain_pp": 1.4555082389618557,
+      "nc_base_centroid_f1": 0.8845713905256499,
+      "nc_own_centroid_f1": 0.967349165970927,
+      "intra_var_trace": 127.51729850769043,
+      "intra_var_per_app": {
+        "youtube": 201.73585510253906,
+        "google-drive": 24.84027862548828,
+        "google-docs": 24.48060417175293,
+        "spotify": 159.0967559814453,
+        "discord": 227.43299865722656
+      },
+      "intra_radius_mean": 10.243750381469727,
+      "inter_margin_mean": 15.048642368129194,
+      "inter_margin_min": 11.310264230504922,
+      "closest_pair": "youtube--discord",
+      "pair_margins": {
+        "drive_docs": 13.639011514019254,
+        "docs_youtube": 13.342460824155639,
+        "drive_youtube": 13.58565814633274
+      },
+      "fisher_ratio": 0.731476457594561,
+      "min_margin_over_radius": 1.1041136116479808,
+      "silhouette_overall": 0.15972945094108582,
+      "silhouette_balanced": 0.283132965862751,
+      "silhouette_per_app": {
+        "youtube": -0.009140700101852417,
+        "google-drive": 0.5439848899841309,
+        "google-docs": 0.5452179312705994,
+        "spotify": 0.24329136312007904,
+        "discord": 0.09231134504079819
+      },
+      "shift_magnitude_mean": 8.672555923461914,
+      "shift_magnitude_per_app": {
+        "youtube": 6.720977783203125,
+        "google-drive": 9.591835975646973,
+        "google-docs": 8.112905502319336,
+        "spotify": 11.354544639587402,
+        "discord": 7.582517147064209
+      },
+      "shift_direction_cosine_mean": 0.22390413284301758,
+      "shift_direction_cosine_min": -0.008881160989403725,
+      "procrustes_rel_residual": 0.12601009011268616,
+      "centroid_cosine_mean": 0.5578216135501861,
+      "centroid_cosine_per_app": {
+        "youtube": 0.4422045052051544,
+        "google-drive": 0.8121293783187866,
+        "google-docs": 0.8556482195854187,
+        "spotify": 0.34967243671417236,
+        "discord": 0.3294535279273987
+      },
+      "paired_sessions_for_cka": 199,
+      "cka_linear_std": 0.9578238712335478,
+      "cka_rbf_std": 0.9658216617966205,
+      "cka_linear_raw": 0.9635730378923848,
+      "cka_rbf_raw": 0.9701644835932771,
+      "oracle_39round": {
+        "target_only_lr_f1": 1.0,
+        "target_only_mlp_f1": 1.0,
+        "base_plus_target_lr_f1": 1.0,
+        "base_plus_target_mlp_f1": 1.0,
+        "target_only_lr_chosen": {
+          "C": 1.0,
+          "class_weight": null
+        }
+      }
+    },
+    "RTT200": {
+      "flows": 569,
+      "orig_base_lr_f1": 0.5816651889102098,
+      "global_translation_recovery_f1": 0.8394783637067667,
+      "global_translation_gain_pp": 25.781317479655684,
+      "nc_base_centroid_f1": 0.5323655353868139,
+      "nc_own_centroid_f1": 0.972468756858159,
+      "intra_var_trace": 121.81215400695801,
+      "intra_var_per_app": {
+        "youtube": 208.96153259277344,
+        "google-drive": 24.783525466918945,
+        "google-docs": 29.741592407226562,
+        "spotify": 123.64470672607422,
+        "discord": 221.92941284179688
+      },
+      "intra_radius_mean": 9.981402492523193,
+      "inter_margin_mean": 15.466446198723158,
+      "inter_margin_min": 10.755827835071033,
+      "closest_pair": "youtube--discord",
+      "pair_margins": {
+        "drive_docs": 15.512336431133248,
+        "docs_youtube": 14.35404846995972,
+        "drive_youtube": 15.403735321987266
+      },
+      "fisher_ratio": 0.8033805167329922,
+      "min_margin_over_radius": 1.0775868264132162,
+      "silhouette_overall": 0.20063170790672302,
+      "silhouette_balanced": 0.32199944257736207,
+      "silhouette_per_app": {
+        "youtube": 0.03920235484838486,
+        "google-drive": 0.5912191867828369,
+        "google-docs": 0.5554906725883484,
+        "spotify": 0.33245474100112915,
+        "discord": 0.09163025766611099
+      },
+      "shift_magnitude_mean": 11.39672565460205,
+      "shift_magnitude_per_app": {
+        "youtube": 7.146193981170654,
+        "google-drive": 15.537229537963867,
+        "google-docs": 11.151809692382812,
+        "spotify": 14.142937660217285,
+        "discord": 9.00545597076416
+      },
+      "shift_direction_cosine_mean": 0.13724175095558167,
+      "shift_direction_cosine_min": -0.032395873218774796,
+      "procrustes_rel_residual": 0.12363854050636292,
+      "centroid_cosine_mean": 0.4451775670051575,
+      "centroid_cosine_per_app": {
+        "youtube": 0.40592160820961,
+        "google-drive": 0.5628489255905151,
+        "google-docs": 0.7401566505432129,
+        "spotify": 0.2485935389995575,
+        "discord": 0.26836711168289185
+      },
+      "paired_sessions_for_cka": 199,
+      "cka_linear_std": 0.9664402955303764,
+      "cka_rbf_std": 0.9668670116044231,
+      "cka_linear_raw": 0.9710107859155435,
+      "cka_rbf_raw": 0.9711600467195053,
+      "oracle_39round": {
+        "target_only_lr_f1": 1.0,
+        "target_only_mlp_f1": 1.0,
+        "base_plus_target_lr_f1": 1.0,
+        "base_plus_target_mlp_f1": 1.0,
+        "target_only_lr_chosen": {
+          "C": 0.01,
+          "class_weight": null
+        }
+      }
+    },
+    "BW20": {
+      "flows": 592,
+      "orig_base_lr_f1": 0.9988528618036815,
+      "global_translation_recovery_f1": 0.9988528618036815,
+      "global_translation_gain_pp": 0.0,
+      "nc_base_centroid_f1": 0.9917661267575022,
+      "nc_own_centroid_f1": 0.9965528093151613,
+      "intra_var_trace": 146.0659008026123,
+      "intra_var_per_app": {
+        "youtube": 223.1986083984375,
+        "google-drive": 29.302236557006836,
+        "google-docs": 38.586090087890625,
+        "spotify": 221.60850524902344,
+        "discord": 217.63406372070312
+      },
+      "intra_radius_mean": 11.154092693328858,
+      "inter_margin_mean": 14.704759983153085,
+      "inter_margin_min": 9.594728373374048,
+      "closest_pair": "youtube--spotify",
+      "pair_margins": {
+        "drive_docs": 15.186963997906105,
+        "docs_youtube": 13.999776595679249,
+        "drive_youtube": 14.9174487354136
+      },
+      "fisher_ratio": 0.6134845719866986,
+      "min_margin_over_radius": 0.8601980131573186,
+      "silhouette_overall": 0.13034549355506897,
+      "silhouette_balanced": 0.2562659618444741,
+      "silhouette_per_app": {
+        "youtube": -0.004088880028575659,
+        "google-drive": 0.5599030256271362,
+        "google-docs": 0.4940442144870758,
+        "spotify": 0.09095145761966705,
+        "discord": 0.14051999151706696
+      },
+      "shift_magnitude_mean": 2.0753796100616455,
+      "shift_magnitude_per_app": {
+        "youtube": 1.9336403608322144,
+        "google-drive": 1.3490384817123413,
+        "google-docs": 2.428378105163574,
+        "spotify": 2.6450512409210205,
+        "discord": 2.0207901000976562
+      },
+      "shift_direction_cosine_mean": -0.01562625542283058,
+      "shift_direction_cosine_min": -0.11406262964010239,
+      "procrustes_rel_residual": 0.024441873654723167,
+      "centroid_cosine_mean": 0.6745060861110688,
+      "centroid_cosine_per_app": {
+        "youtube": 0.48736849427223206,
+        "google-drive": 0.9497934579849243,
+        "google-docs": 0.9274759292602539,
+        "spotify": 0.5051610469818115,
+        "discord": 0.5027315020561218
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 0.980122087710593,
+      "cka_rbf_std": 0.9801548430366033,
+      "cka_linear_raw": 0.9822842923608306,
+      "cka_rbf_raw": 0.982372841242241
+    },
+    "BW5": {
+      "flows": 626,
+      "orig_base_lr_f1": 0.9797402028303436,
+      "global_translation_recovery_f1": 0.9798194338421216,
+      "global_translation_gain_pp": 0.007923101177798042,
+      "nc_base_centroid_f1": 0.9548392945729326,
+      "nc_own_centroid_f1": 0.9800283934654639,
+      "intra_var_trace": 154.32740478515626,
+      "intra_var_per_app": {
+        "youtube": 243.05763244628906,
+        "google-drive": 32.2252311706543,
+        "google-docs": 34.6337776184082,
+        "spotify": 224.3282012939453,
+        "discord": 237.39218139648438
+      },
+      "intra_radius_mean": 11.450464820861816,
+      "inter_margin_mean": 14.527036468460016,
+      "inter_margin_min": 9.858062872253395,
+      "closest_pair": "youtube--discord",
+      "pair_margins": {
+        "drive_docs": 14.961745606307602,
+        "docs_youtube": 13.758641691089668,
+        "drive_youtube": 14.766091679352725
+      },
+      "fisher_ratio": 0.5676210743428061,
+      "min_margin_over_radius": 0.8609312396028506,
+      "silhouette_overall": 0.10400024801492691,
+      "silhouette_balanced": 0.23944064304232598,
+      "silhouette_per_app": {
+        "youtube": -0.041321609169244766,
+        "google-drive": 0.5301626324653625,
+        "google-docs": 0.5115549564361572,
+        "spotify": 0.09720995277166367,
+        "discord": 0.09959728270769119
+      },
+      "shift_magnitude_mean": 4.442148685455322,
+      "shift_magnitude_per_app": {
+        "youtube": 5.0290141105651855,
+        "google-drive": 1.4403549432754517,
+        "google-docs": 2.747746467590332,
+        "spotify": 5.902810573577881,
+        "discord": 7.090817451477051
+      },
+      "shift_direction_cosine_mean": 0.03712043911218643,
+      "shift_direction_cosine_min": -0.14149363338947296,
+      "procrustes_rel_residual": 0.05499470606446266,
+      "centroid_cosine_mean": 0.599221158027649,
+      "centroid_cosine_per_app": {
+        "youtube": 0.3717377185821533,
+        "google-drive": 0.9443217515945435,
+        "google-docs": 0.9308626055717468,
+        "spotify": 0.42962557077407837,
+        "discord": 0.31955814361572266
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 0.9792369239341022,
+      "cka_rbf_std": 0.9799490151106051,
+      "cka_linear_raw": 0.9807481360089958,
+      "cka_rbf_raw": 0.9811561671500985
+    },
+    "BW1": {
+      "flows": 474,
+      "orig_base_lr_f1": 0.8554632317335278,
+      "global_translation_recovery_f1": 0.8659898140489443,
+      "global_translation_gain_pp": 1.0526582315416477,
+      "nc_base_centroid_f1": 0.8680097196387646,
+      "nc_own_centroid_f1": 0.9803209345753807,
+      "intra_var_trace": 170.37025756835936,
+      "intra_var_per_app": {
+        "youtube": 232.56356811523438,
+        "google-drive": 80.19270324707031,
+        "google-docs": 69.24382019042969,
+        "spotify": 245.916748046875,
+        "discord": 223.9344482421875
+      },
+      "intra_radius_mean": 12.565309143066406,
+      "inter_margin_mean": 13.446147624334765,
+      "inter_margin_min": 9.047023651996431,
+      "closest_pair": "youtube--spotify",
+      "pair_margins": {
+        "drive_docs": 14.304874661400026,
+        "docs_youtube": 12.593366908524949,
+        "drive_youtube": 13.796750532100011
+      },
+      "fisher_ratio": 0.4417642483127228,
+      "min_margin_over_radius": 0.7200000850745976,
+      "silhouette_overall": 0.09406948834657669,
+      "silhouette_balanced": 0.1713992640376091,
+      "silhouette_per_app": {
+        "youtube": -0.013645775616168976,
+        "google-drive": 0.34330445528030396,
+        "google-docs": 0.37633591890335083,
+        "spotify": 0.050062477588653564,
+        "discord": 0.10093924403190613
+      },
+      "shift_magnitude_mean": 9.182143211364746,
+      "shift_magnitude_per_app": {
+        "youtube": 8.98117733001709,
+        "google-drive": 8.85498332977295,
+        "google-docs": 9.627802848815918,
+        "spotify": 8.451486587524414,
+        "discord": 9.99526596069336
+      },
+      "shift_direction_cosine_mean": 0.2100936621427536,
+      "shift_direction_cosine_min": -0.03571100905537605,
+      "procrustes_rel_residual": 0.11596548557281494,
+      "centroid_cosine_mean": 0.43783370554447176,
+      "centroid_cosine_per_app": {
+        "youtube": 0.2474231868982315,
+        "google-drive": 0.7315791845321655,
+        "google-docs": 0.7288860082626343,
+        "spotify": 0.27234187722206116,
+        "discord": 0.20893827080726624
+      },
+      "paired_sessions_for_cka": 199,
+      "cka_linear_std": 0.9351252688299838,
+      "cka_rbf_std": 0.9319059138604902,
+      "cka_linear_raw": 0.9421063868518955,
+      "cka_rbf_raw": 0.9388603637619177,
+      "oracle_39round": {
+        "target_only_lr_f1": 0.9969881606559199,
+        "target_only_mlp_f1": 0.9969881606559199,
+        "base_plus_target_lr_f1": 0.9953960664404506,
+        "base_plus_target_mlp_f1": 0.9940058846967237,
+        "target_only_lr_chosen": {
+          "C": 10.0,
+          "class_weight": null
+        }
+      }
+    },
+    "LOSS1": {
+      "flows": 578,
+      "orig_base_lr_f1": 0.9875171349181846,
+      "global_translation_recovery_f1": 0.9875171349181846,
+      "global_translation_gain_pp": 0.0,
+      "nc_base_centroid_f1": 0.9808607412974727,
+      "nc_own_centroid_f1": 0.9842526326386313,
+      "intra_var_trace": 153.00249710083008,
+      "intra_var_per_app": {
+        "youtube": 223.81642150878906,
+        "google-drive": 54.15082931518555,
+        "google-docs": 63.039588928222656,
+        "spotify": 201.0618133544922,
+        "discord": 222.94383239746094
+      },
+      "intra_radius_mean": 11.593174171447753,
+      "inter_margin_mean": 14.34409794106179,
+      "inter_margin_min": 10.348245925479846,
+      "closest_pair": "youtube--spotify",
+      "pair_margins": {
+        "drive_docs": 14.061560979418072,
+        "docs_youtube": 13.136571057930503,
+        "drive_youtube": 13.932591544015803
+      },
+      "fisher_ratio": 0.5542394898565439,
+      "min_margin_over_radius": 0.8926154107962961,
+      "silhouette_overall": 0.1245158389210701,
+      "silhouette_balanced": 0.22115966966375708,
+      "silhouette_per_app": {
+        "youtube": -0.003062054980546236,
+        "google-drive": 0.44831523299217224,
+        "google-docs": 0.39517322182655334,
+        "spotify": 0.13406924903392792,
+        "discord": 0.13130269944667816
+      },
+      "shift_magnitude_mean": 1.5452890396118164,
+      "shift_magnitude_per_app": {
+        "youtube": 1.1347296237945557,
+        "google-drive": 1.6759878396987915,
+        "google-docs": 1.923902153968811,
+        "spotify": 1.9332971572875977,
+        "discord": 1.058528184890747
+      },
+      "shift_direction_cosine_mean": 0.008242213167250156,
+      "shift_direction_cosine_min": -0.14209604263305664,
+      "procrustes_rel_residual": 0.05083422362804413,
+      "centroid_cosine_mean": 0.6716836750507355,
+      "centroid_cosine_per_app": {
+        "youtube": 0.49336543679237366,
+        "google-drive": 0.9057171940803528,
+        "google-docs": 0.8871905207633972,
+        "spotify": 0.5743368268013,
+        "discord": 0.49780839681625366
+      },
+      "paired_sessions_for_cka": 199,
+      "cka_linear_std": 0.9516181935494404,
+      "cka_rbf_std": 0.9532799326166213,
+      "cka_linear_raw": 0.9545902018251682,
+      "cka_rbf_raw": 0.9557785790702061,
+      "oracle_39round": {
+        "target_only_lr_f1": 0.9870965490855321,
+        "target_only_mlp_f1": 0.9883109333982629,
+        "base_plus_target_lr_f1": 0.9907382038706063,
+        "base_plus_target_mlp_f1": 0.9875171349181846,
+        "target_only_lr_chosen": {
+          "C": 0.1,
+          "class_weight": null
+        }
+      }
+    },
+    "LOSS5": {
+      "flows": 594,
+      "orig_base_lr_f1": 0.9498261773186844,
+      "global_translation_recovery_f1": 0.9600859650417319,
+      "global_translation_gain_pp": 1.0259787723047586,
+      "nc_base_centroid_f1": 0.9543710108368705,
+      "nc_own_centroid_f1": 0.9223258028927919,
+      "intra_var_trace": 178.9037094116211,
+      "intra_var_per_app": {
+        "youtube": 240.89715576171875,
+        "google-drive": 104.98433685302734,
+        "google-docs": 105.39350891113281,
+        "spotify": 212.35833740234375,
+        "discord": 230.8852081298828
+      },
+      "intra_radius_mean": 12.888712120056152,
+      "inter_margin_mean": 12.97869718662586,
+      "inter_margin_min": 9.54024558777116,
+      "closest_pair": "youtube--spotify",
+      "pair_margins": {
+        "drive_docs": 12.513445861346364,
+        "docs_youtube": 11.368310391508466,
+        "drive_youtube": 11.98220896799435
+      },
+      "fisher_ratio": 0.38759736071920714,
+      "min_margin_over_radius": 0.7402016197510971,
+      "silhouette_overall": 0.08411785215139389,
+      "silhouette_balanced": 0.1479869421571493,
+      "silhouette_per_app": {
+        "youtube": -0.02219844050705433,
+        "google-drive": 0.27762436866760254,
+        "google-docs": 0.25978583097457886,
+        "spotify": 0.11176291108131409,
+        "discord": 0.11296004056930542
+      },
+      "shift_magnitude_mean": 3.125107765197754,
+      "shift_magnitude_per_app": {
+        "youtube": 2.3097221851348877,
+        "google-drive": 3.7301535606384277,
+        "google-docs": 4.122918605804443,
+        "spotify": 3.324970245361328,
+        "discord": 2.1377742290496826
+      },
+      "shift_direction_cosine_mean": 0.036604978144168854,
+      "shift_direction_cosine_min": -0.07052715122699738,
+      "procrustes_rel_residual": 0.14579430222511292,
+      "centroid_cosine_mean": 0.6033041894435882,
+      "centroid_cosine_per_app": {
+        "youtube": 0.4372260272502899,
+        "google-drive": 0.7994834184646606,
+        "google-docs": 0.7902758717536926,
+        "spotify": 0.5266107320785522,
+        "discord": 0.46292489767074585
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 0.8925106576440778,
+      "cka_rbf_std": 0.9002831088129085,
+      "cka_linear_raw": 0.8995512447867786,
+      "cka_rbf_raw": 0.9058292413041714,
+      "oracle_39round": {
+        "target_only_lr_f1": 0.9912235630530809,
+        "target_only_mlp_f1": 0.9856301451878462,
+        "base_plus_target_lr_f1": 0.9825208037701791,
+        "base_plus_target_mlp_f1": 0.9868481750037755,
+        "target_only_lr_chosen": {
+          "C": 1.0,
+          "class_weight": "balanced"
+        }
+      }
+    },
+    "JIT5": {
+      "flows": 579,
+      "orig_base_lr_f1": 1.0,
+      "global_translation_recovery_f1": 1.0,
+      "global_translation_gain_pp": 0.0,
+      "nc_base_centroid_f1": 0.9941346175663105,
+      "nc_own_centroid_f1": 0.9976498158687648,
+      "intra_var_trace": 162.70455627441407,
+      "intra_var_per_app": {
+        "youtube": 225.37982177734375,
+        "google-drive": 80.96055603027344,
+        "google-docs": 72.3114013671875,
+        "spotify": 206.572998046875,
+        "discord": 228.29800415039062
+      },
+      "intra_radius_mean": 12.336730194091796,
+      "inter_margin_mean": 13.803146727562387,
+      "inter_margin_min": 10.450329403769473,
+      "closest_pair": "youtube--spotify",
+      "pair_margins": {
+        "drive_docs": 13.794645215453075,
+        "docs_youtube": 12.907863445870632,
+        "drive_youtube": 13.012841781185504
+      },
+      "fisher_ratio": 0.4813818069947969,
+      "min_margin_over_radius": 0.8470906990228462,
+      "silhouette_overall": 0.10216386616230011,
+      "silhouette_balanced": 0.17749948846176267,
+      "silhouette_per_app": {
+        "youtube": -0.006146994885057211,
+        "google-drive": 0.3129439353942871,
+        "google-docs": 0.3499130606651306,
+        "spotify": 0.12890496850013733,
+        "discord": 0.10188247263431549
+      },
+      "shift_magnitude_mean": 4.61608362197876,
+      "shift_magnitude_per_app": {
+        "youtube": 2.7417654991149902,
+        "google-drive": 5.293412208557129,
+        "google-docs": 4.853684902191162,
+        "spotify": 6.3250603675842285,
+        "discord": 3.8664944171905518
+      },
+      "shift_direction_cosine_mean": 0.12828876078128815,
+      "shift_direction_cosine_min": -0.01480580773204565,
+      "procrustes_rel_residual": 0.09166110306978226,
+      "centroid_cosine_mean": 0.6058401525020599,
+      "centroid_cosine_per_app": {
+        "youtube": 0.47359389066696167,
+        "google-drive": 0.8196843862533569,
+        "google-docs": 0.8388277888298035,
+        "spotify": 0.45715081691741943,
+        "discord": 0.4399438798427582
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 0.9587005688198522,
+      "cka_rbf_std": 0.9594321741060977,
+      "cka_linear_raw": 0.9637806030947607,
+      "cka_rbf_raw": 0.9646916598734447
+    },
+    "JIT20": {
+      "flows": 588,
+      "orig_base_lr_f1": 0.9876305151032009,
+      "global_translation_recovery_f1": 0.9835245008088842,
+      "global_translation_gain_pp": -0.41060142943166733,
+      "nc_base_centroid_f1": 0.9659307182045733,
+      "nc_own_centroid_f1": 0.9643606431454079,
+      "intra_var_trace": 163.54748992919923,
+      "intra_var_per_app": {
+        "youtube": 222.0570068359375,
+        "google-drive": 86.72457122802734,
+        "google-docs": 75.52754211425781,
+        "spotify": 202.8677520751953,
+        "discord": 230.56057739257812
+      },
+      "intra_radius_mean": 12.400851631164551,
+      "inter_margin_mean": 13.696676348588884,
+      "inter_margin_min": 10.588997208028138,
+      "closest_pair": "youtube--spotify",
+      "pair_margins": {
+        "drive_docs": 12.694673636837585,
+        "docs_youtube": 12.566414202636826,
+        "drive_youtube": 12.451135508710589
+      },
+      "fisher_ratio": 0.4722495092784891,
+      "min_margin_over_radius": 0.8538927424481842,
+      "silhouette_overall": 0.09801658987998962,
+      "silhouette_balanced": 0.16107831778936088,
+      "silhouette_per_app": {
+        "youtube": -0.0035724102053791285,
+        "google-drive": 0.2631584107875824,
+        "google-docs": 0.31477153301239014,
+        "spotify": 0.13385510444641113,
+        "discord": 0.09717895090579987
+      },
+      "shift_magnitude_mean": 6.963162899017334,
+      "shift_magnitude_per_app": {
+        "youtube": 4.630240440368652,
+        "google-drive": 9.173993110656738,
+        "google-docs": 7.864121913909912,
+        "spotify": 7.113636016845703,
+        "discord": 6.033824443817139
+      },
+      "shift_direction_cosine_mean": 0.18830600380897522,
+      "shift_direction_cosine_min": -0.041449714452028275,
+      "procrustes_rel_residual": 0.11791788041591644,
+      "centroid_cosine_mean": 0.5527203738689422,
+      "centroid_cosine_per_app": {
+        "youtube": 0.4513297379016876,
+        "google-drive": 0.7182220816612244,
+        "google-docs": 0.7719302773475647,
+        "spotify": 0.44444578886032104,
+        "discord": 0.3776739835739136
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 0.9512347079673437,
+      "cka_rbf_std": 0.9523625681685606,
+      "cka_linear_raw": 0.9559441023069325,
+      "cka_rbf_raw": 0.9573070140363948,
+      "oracle_39round": {
+        "target_only_lr_f1": 1.0,
+        "target_only_mlp_f1": 0.9970345862818981,
+        "base_plus_target_lr_f1": 0.9958718688665597,
+        "base_plus_target_mlp_f1": 0.995726712325045,
+        "target_only_lr_chosen": {
+          "C": 100.0,
+          "class_weight": "balanced"
+        }
+      }
+    }
+  },
+  "p2s_L_128": {
+    "BASE-test": {
+      "flows": 590,
+      "orig_base_lr_f1": 0.9901252968811877,
+      "global_translation_recovery_f1": 0.9901252968811877,
+      "global_translation_gain_pp": 0.0,
+      "nc_base_centroid_f1": 0.9777433254329931,
+      "nc_own_centroid_f1": 0.9668208891060711,
+      "intra_var_trace": 76.04404373168946,
+      "intra_var_per_app": {
+        "youtube": 75.56710052490234,
+        "google-drive": 24.222606658935547,
+        "google-docs": 52.652915954589844,
+        "spotify": 118.19127655029297,
+        "discord": 109.58631896972656
+      },
+      "intra_radius_mean": 8.293451881408691,
+      "inter_margin_mean": 10.311274212700761,
+      "inter_margin_min": 7.500415843531052,
+      "closest_pair": "youtube--google-drive",
+      "pair_margins": {
+        "drive_docs": 7.6020386041989845,
+        "docs_youtube": 8.669366978501207,
+        "drive_youtube": 7.500415843531052
+      },
+      "fisher_ratio": 0.5815951707979002,
+      "min_margin_over_radius": 0.9043780503923371,
+      "silhouette_overall": 0.09748605638742447,
+      "silhouette_balanced": 0.14656479321420193,
+      "silhouette_per_app": {
+        "youtube": 0.013109909370541573,
+        "google-drive": 0.3927249312400818,
+        "google-docs": 0.09881358593702316,
+        "spotify": 0.05776307359337807,
+        "discord": 0.17041246592998505
+      },
+      "shift_magnitude_mean": 0.0,
+      "shift_magnitude_per_app": {
+        "youtube": 0.0,
+        "google-drive": 0.0,
+        "google-docs": 0.0,
+        "spotify": 0.0,
+        "discord": 0.0
+      },
+      "shift_direction_cosine_mean": 0.0,
+      "shift_direction_cosine_min": 0.0,
+      "procrustes_rel_residual": 6.242353833840752e-07,
+      "centroid_cosine_mean": 0.7457785964012146,
+      "centroid_cosine_per_app": {
+        "youtube": 0.6763143539428711,
+        "google-drive": 0.9198387265205383,
+        "google-docs": 0.8609474301338196,
+        "spotify": 0.5951499342918396,
+        "discord": 0.6766425371170044
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 1.0,
+      "cka_rbf_std": 1.0,
+      "cka_linear_raw": 1.0,
+      "cka_rbf_raw": 1.0,
+      "oracle_39round": {
+        "target_only_lr_f1": 1.0,
+        "target_only_mlp_f1": 0.9969769539389792,
+        "base_plus_target_lr_f1": 1.0,
+        "base_plus_target_mlp_f1": 1.0,
+        "target_only_lr_chosen": {
+          "C": 0.1,
+          "class_weight": "balanced"
+        }
+      }
+    },
+    "RTT20": {
+      "flows": 576,
+      "orig_base_lr_f1": 0.9882306973290245,
+      "global_translation_recovery_f1": 0.9905626386876023,
+      "global_translation_gain_pp": 0.2331941358577838,
+      "nc_base_centroid_f1": 0.9595732595997731,
+      "nc_own_centroid_f1": 0.9676682081107874,
+      "intra_var_trace": 67.66764297485352,
+      "intra_var_per_app": {
+        "youtube": 52.41558837890625,
+        "google-drive": 21.656002044677734,
+        "google-docs": 37.13818359375,
+        "spotify": 108.17835998535156,
+        "discord": 118.95008087158203
+      },
+      "intra_radius_mean": 7.6709239959716795,
+      "inter_margin_mean": 10.447322350578071,
+      "inter_margin_min": 6.122340489189103,
+      "closest_pair": "google-drive--google-docs",
+      "pair_margins": {
+        "drive_docs": 6.122340489189103,
+        "docs_youtube": 8.454486965915525,
+        "drive_youtube": 6.868639409951152
+      },
+      "fisher_ratio": 0.6802523702655305,
+      "min_margin_over_radius": 0.7981229500388999,
+      "silhouette_overall": 0.11637035757303238,
+      "silhouette_balanced": 0.14810681641101836,
+      "silhouette_per_app": {
+        "youtube": 0.07418534904718399,
+        "google-drive": 0.32339897751808167,
+        "google-docs": 0.10696669667959213,
+        "spotify": 0.11355703324079514,
+        "discord": 0.12242602556943893
+      },
+      "shift_magnitude_mean": 2.7261738777160645,
+      "shift_magnitude_per_app": {
+        "youtube": 2.075889825820923,
+        "google-drive": 1.4930602312088013,
+        "google-docs": 3.533104181289673,
+        "spotify": 3.8291218280792236,
+        "discord": 2.6996936798095703
+      },
+      "shift_direction_cosine_mean": 0.16426679491996765,
+      "shift_direction_cosine_min": -0.05762505531311035,
+      "procrustes_rel_residual": 0.11625548452138901,
+      "centroid_cosine_mean": 0.7364505887031555,
+      "centroid_cosine_per_app": {
+        "youtube": 0.7412511706352234,
+        "google-drive": 0.9204012155532837,
+        "google-docs": 0.858738124370575,
+        "spotify": 0.5536619424819946,
+        "discord": 0.6082004904747009
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 0.9093449696059478,
+      "cka_rbf_std": 0.9034491251059931,
+      "cka_linear_raw": 0.9345063816884808,
+      "cka_rbf_raw": 0.926410347485798
+    },
+    "RTT50": {
+      "flows": 584,
+      "orig_base_lr_f1": 0.9572097696475929,
+      "global_translation_recovery_f1": 0.9611103099405607,
+      "global_translation_gain_pp": 0.39005402929678246,
+      "nc_base_centroid_f1": 0.8905786992357125,
+      "nc_own_centroid_f1": 0.9275253665369945,
+      "intra_var_trace": 69.29439735412598,
+      "intra_var_per_app": {
+        "youtube": 63.12770462036133,
+        "google-drive": 22.692869186401367,
+        "google-docs": 44.7056884765625,
+        "spotify": 95.57554626464844,
+        "discord": 120.37017822265625
+      },
+      "intra_radius_mean": 7.834374523162841,
+      "inter_margin_mean": 10.675469942898165,
+      "inter_margin_min": 6.196859180429839,
+      "closest_pair": "youtube--google-drive",
+      "pair_margins": {
+        "drive_docs": 6.362071432573277,
+        "docs_youtube": 8.161444409920847,
+        "drive_youtube": 6.196859180429839
+      },
+      "fisher_ratio": 0.7010184716465115,
+      "min_margin_over_radius": 0.7909832702162015,
+      "silhouette_overall": 0.10736710578203201,
+      "silhouette_balanced": 0.1452110517770052,
+      "silhouette_per_app": {
+        "youtube": -0.013229100033640862,
+        "google-drive": 0.34019505977630615,
+        "google-docs": 0.07996527850627899,
+        "spotify": 0.20292189717292786,
+        "discord": 0.11620212346315384
+      },
+      "shift_magnitude_mean": 3.783005952835083,
+      "shift_magnitude_per_app": {
+        "youtube": 2.638244390487671,
+        "google-drive": 3.0778939723968506,
+        "google-docs": 4.2967915534973145,
+        "spotify": 5.693784713745117,
+        "discord": 3.2083141803741455
+      },
+      "shift_direction_cosine_mean": 0.0610065683722496,
+      "shift_direction_cosine_min": -0.22435395419597626,
+      "procrustes_rel_residual": 0.17254072427749634,
+      "centroid_cosine_mean": 0.7013099014759063,
+      "centroid_cosine_per_app": {
+        "youtube": 0.7033436298370361,
+        "google-drive": 0.8926694989204407,
+        "google-docs": 0.8180707097053528,
+        "spotify": 0.49548861384391785,
+        "discord": 0.5969770550727844
+      },
+      "paired_sessions_for_cka": 199,
+      "cka_linear_std": 0.8945322618063988,
+      "cka_rbf_std": 0.8900176683603745,
+      "cka_linear_raw": 0.9181499002678863,
+      "cka_rbf_raw": 0.912427517736351
+    },
+    "RTT100": {
+      "flows": 574,
+      "orig_base_lr_f1": 0.9259448437731461,
+      "global_translation_recovery_f1": 0.9333776363808312,
+      "global_translation_gain_pp": 0.7432792607685035,
+      "nc_base_centroid_f1": 0.8845441735505057,
+      "nc_own_centroid_f1": 0.9682001449810894,
+      "intra_var_trace": 66.45830535888672,
+      "intra_var_per_app": {
+        "youtube": 54.136375427246094,
+        "google-drive": 23.152423858642578,
+        "google-docs": 37.121395111083984,
+        "spotify": 93.52043151855469,
+        "discord": 124.36090087890625
+      },
+      "intra_radius_mean": 7.556456184387207,
+      "inter_margin_mean": 10.711809690026703,
+      "inter_margin_min": 5.810597197868513,
+      "closest_pair": "youtube--google-drive",
+      "pair_margins": {
+        "drive_docs": 6.951340083833696,
+        "docs_youtube": 8.774294641980939,
+        "drive_youtube": 5.810597197868513
+      },
+      "fisher_ratio": 0.7303940741305385,
+      "min_margin_over_radius": 0.768957968667124,
+      "silhouette_overall": 0.12739141285419464,
+      "silhouette_balanced": 0.1690286073833704,
+      "silhouette_per_app": {
+        "youtube": 0.02843278832733631,
+        "google-drive": 0.3338180184364319,
+        "google-docs": 0.16478411853313446,
+        "spotify": 0.2140190601348877,
+        "discord": 0.10408905148506165
+      },
+      "shift_magnitude_mean": 4.887066841125488,
+      "shift_magnitude_per_app": {
+        "youtube": 3.687270164489746,
+        "google-drive": 3.764104127883911,
+        "google-docs": 5.578305721282959,
+        "spotify": 6.743983745574951,
+        "discord": 4.66166877746582
+      },
+      "shift_direction_cosine_mean": -0.002533223479986191,
+      "shift_direction_cosine_min": -0.21113114058971405,
+      "procrustes_rel_residual": 0.17051558196544647,
+      "centroid_cosine_mean": 0.6686337292194366,
+      "centroid_cosine_per_app": {
+        "youtube": 0.6977405548095703,
+        "google-drive": 0.8695279955863953,
+        "google-docs": 0.7923017740249634,
+        "spotify": 0.43181559443473816,
+        "discord": 0.5517827272415161
+      },
+      "paired_sessions_for_cka": 199,
+      "cka_linear_std": 0.8981195148903501,
+      "cka_rbf_std": 0.8941627311853977,
+      "cka_linear_raw": 0.9218785246226183,
+      "cka_rbf_raw": 0.9164580664262555,
+      "oracle_39round": {
+        "target_only_lr_f1": 0.9968804041911092,
+        "target_only_mlp_f1": 0.9938292851663105,
+        "base_plus_target_lr_f1": 0.9908360177681328,
+        "base_plus_target_mlp_f1": 0.9938292851663105,
+        "target_only_lr_chosen": {
+          "C": 0.01,
+          "class_weight": "balanced"
+        }
+      }
+    },
+    "RTT200": {
+      "flows": 569,
+      "orig_base_lr_f1": 0.8987449186207886,
+      "global_translation_recovery_f1": 0.8794423133700133,
+      "global_translation_gain_pp": -1.9302605250775318,
+      "nc_base_centroid_f1": 0.8105981493498715,
+      "nc_own_centroid_f1": 0.9634261155587309,
+      "intra_var_trace": 66.03134422302246,
+      "intra_var_per_app": {
+        "youtube": 57.12435531616211,
+        "google-drive": 33.12495422363281,
+        "google-docs": 31.75962257385254,
+        "spotify": 85.30343627929688,
+        "discord": 122.84435272216797
+      },
+      "intra_radius_mean": 7.553434753417969,
+      "inter_margin_mean": 10.604549742112537,
+      "inter_margin_min": 7.012347818489673,
+      "closest_pair": "youtube--google-drive",
+      "pair_margins": {
+        "drive_docs": 7.319087670052021,
+        "docs_youtube": 8.379473913932246,
+        "drive_youtube": 7.012347818489673
+      },
+      "fisher_ratio": 0.7094514240197995,
+      "min_margin_over_radius": 0.9283654453116906,
+      "silhouette_overall": 0.1629912406206131,
+      "silhouette_balanced": 0.1970124989748001,
+      "silhouette_per_app": {
+        "youtube": 0.11616069823503494,
+        "google-drive": 0.2692860960960388,
+        "google-docs": 0.2653452455997467,
+        "spotify": 0.23142899572849274,
+        "discord": 0.10284145921468735
+      },
+      "shift_magnitude_mean": 6.021866798400879,
+      "shift_magnitude_per_app": {
+        "youtube": 3.0605595111846924,
+        "google-drive": 5.011931896209717,
+        "google-docs": 8.065783500671387,
+        "spotify": 7.858949661254883,
+        "discord": 6.112110614776611
+      },
+      "shift_direction_cosine_mean": 0.020759666338562965,
+      "shift_direction_cosine_min": -0.21760201454162598,
+      "procrustes_rel_residual": 0.15441015362739563,
+      "centroid_cosine_mean": 0.6086997568607331,
+      "centroid_cosine_per_app": {
+        "youtube": 0.6815846562385559,
+        "google-drive": 0.7818257212638855,
+        "google-docs": 0.686060905456543,
+        "spotify": 0.413958340883255,
+        "discord": 0.4800691604614258
+      },
+      "paired_sessions_for_cka": 199,
+      "cka_linear_std": 0.8643516066791326,
+      "cka_rbf_std": 0.8660064332577347,
+      "cka_linear_raw": 0.8992226499643334,
+      "cka_rbf_raw": 0.8957457371921105,
+      "oracle_39round": {
+        "target_only_lr_f1": 1.0,
+        "target_only_mlp_f1": 1.0,
+        "base_plus_target_lr_f1": 0.9839302540403982,
+        "base_plus_target_mlp_f1": 0.9969769539389792,
+        "target_only_lr_chosen": {
+          "C": 0.1,
+          "class_weight": "balanced"
+        }
+      }
+    },
+    "BW20": {
+      "flows": 592,
+      "orig_base_lr_f1": 0.9795707590173081,
+      "global_translation_recovery_f1": 0.9795707590173081,
+      "global_translation_gain_pp": 0.0,
+      "nc_base_centroid_f1": 0.9414344027185877,
+      "nc_own_centroid_f1": 0.983094574193929,
+      "intra_var_trace": 79.03852653503418,
+      "intra_var_per_app": {
+        "youtube": 90.28504180908203,
+        "google-drive": 18.329374313354492,
+        "google-docs": 40.876319885253906,
+        "spotify": 129.80543518066406,
+        "discord": 115.8964614868164
+      },
+      "intra_radius_mean": 8.334609699249267,
+      "inter_margin_mean": 10.24005568951288,
+      "inter_margin_min": 6.830800679630145,
+      "closest_pair": "google-drive--google-docs",
+      "pair_margins": {
+        "drive_docs": 6.830800679630145,
+        "docs_youtube": 8.693015945614292,
+        "drive_youtube": 7.919867153219079
+      },
+      "fisher_ratio": 0.5583949265511089,
+      "min_margin_over_radius": 0.8195705529252826,
+      "silhouette_overall": 0.07112109661102295,
+      "silhouette_balanced": 0.13371197506785393,
+      "silhouette_per_app": {
+        "youtube": -0.03708448261022568,
+        "google-drive": 0.41200369596481323,
+        "google-docs": 0.10814304649829865,
+        "spotify": 0.03721800819039345,
+        "discord": 0.14827960729599
+      },
+      "shift_magnitude_mean": 2.5898332595825195,
+      "shift_magnitude_per_app": {
+        "youtube": 2.050351858139038,
+        "google-drive": 1.1650744676589966,
+        "google-docs": 4.6513214111328125,
+        "spotify": 2.486011266708374,
+        "discord": 2.5964066982269287
+      },
+      "shift_direction_cosine_mean": 0.021641071885824203,
+      "shift_direction_cosine_min": -0.17776578664779663,
+      "procrustes_rel_residual": 0.08897945284843445,
+      "centroid_cosine_mean": 0.7067174315452576,
+      "centroid_cosine_per_app": {
+        "youtube": 0.6128145456314087,
+        "google-drive": 0.9360830187797546,
+        "google-docs": 0.8246010541915894,
+        "spotify": 0.5273409485816956,
+        "discord": 0.6327475905418396
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 0.9149583051705205,
+      "cka_rbf_std": 0.9102638031643608,
+      "cka_linear_raw": 0.9371859434577059,
+      "cka_rbf_raw": 0.9311483725835181
+    },
+    "BW5": {
+      "flows": 626,
+      "orig_base_lr_f1": 0.8572132975061857,
+      "global_translation_recovery_f1": 0.8746448285486756,
+      "global_translation_gain_pp": 1.7431531042489956,
+      "nc_base_centroid_f1": 0.7940030401348794,
+      "nc_own_centroid_f1": 0.9084105174406736,
+      "intra_var_trace": 84.59849128723144,
+      "intra_var_per_app": {
+        "youtube": 121.68189239501953,
+        "google-drive": 27.0354061126709,
+        "google-docs": 34.82435989379883,
+        "spotify": 127.74530029296875,
+        "discord": 111.70549774169922
+      },
+      "intra_radius_mean": 8.651403331756592,
+      "inter_margin_mean": 10.70148025531943,
+      "inter_margin_min": 6.560826002378258,
+      "closest_pair": "google-drive--google-docs",
+      "pair_margins": {
+        "drive_docs": 6.560826002378258,
+        "docs_youtube": 9.266366227131929,
+        "drive_youtube": 8.652432644814155
+      },
+      "fisher_ratio": 0.5733365428465849,
+      "min_margin_over_radius": 0.7583539630264977,
+      "silhouette_overall": 0.08206126093864441,
+      "silhouette_balanced": 0.13915059119462966,
+      "silhouette_per_app": {
+        "youtube": -0.06251122802495956,
+        "google-drive": 0.3131028711795807,
+        "google-docs": 0.17618723213672638,
+        "spotify": 0.08590233325958252,
+        "discord": 0.18307174742221832
+      },
+      "shift_magnitude_mean": 4.624078750610352,
+      "shift_magnitude_per_app": {
+        "youtube": 5.483992099761963,
+        "google-drive": 1.8821446895599365,
+        "google-docs": 4.989498615264893,
+        "spotify": 5.657926559448242,
+        "discord": 5.106832027435303
+      },
+      "shift_direction_cosine_mean": 0.04947122186422348,
+      "shift_direction_cosine_min": -0.18152712285518646,
+      "procrustes_rel_residual": 0.18406444787979126,
+      "centroid_cosine_mean": 0.6293914496898652,
+      "centroid_cosine_per_app": {
+        "youtube": 0.3966200649738312,
+        "google-drive": 0.9009703397750854,
+        "google-docs": 0.8274591565132141,
+        "spotify": 0.41156256198883057,
+        "discord": 0.6103451251983643
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 0.894392639700917,
+      "cka_rbf_std": 0.890974181514898,
+      "cka_linear_raw": 0.9270896333804312,
+      "cka_rbf_raw": 0.9192751128694587
+    },
+    "BW1": {
+      "flows": 474,
+      "orig_base_lr_f1": 0.8086552527009608,
+      "global_translation_recovery_f1": 0.8295823298711383,
+      "global_translation_gain_pp": 2.09270771701775,
+      "nc_base_centroid_f1": 0.7629220216815582,
+      "nc_own_centroid_f1": 0.9501731155179429,
+      "intra_var_trace": 98.88619384765624,
+      "intra_var_per_app": {
+        "youtube": 108.65007019042969,
+        "google-drive": 79.07160949707031,
+        "google-docs": 73.03068542480469,
+        "spotify": 122.35446166992188,
+        "discord": 111.32414245605469
+      },
+      "intra_radius_mean": 9.769050025939942,
+      "inter_margin_mean": 10.94847031940013,
+      "inter_margin_min": 6.778998793320851,
+      "closest_pair": "youtube--spotify",
+      "pair_margins": {
+        "drive_docs": 9.000861620670392,
+        "docs_youtube": 10.510466913560435,
+        "drive_youtube": 9.122484970543027
+      },
+      "fisher_ratio": 0.5064466891797891,
+      "min_margin_over_radius": 0.6939261008307306,
+      "silhouette_overall": 0.12406425923109055,
+      "silhouette_balanced": 0.1462365746498108,
+      "silhouette_per_app": {
+        "youtube": 0.07590047270059586,
+        "google-drive": 0.16396602988243103,
+        "google-docs": 0.20250627398490906,
+        "spotify": 0.06325791031122208,
+        "discord": 0.22555218636989594
+      },
+      "shift_magnitude_mean": 9.381858825683594,
+      "shift_magnitude_per_app": {
+        "youtube": 9.771440505981445,
+        "google-drive": 11.001349449157715,
+        "google-docs": 10.518152236938477,
+        "spotify": 7.575814723968506,
+        "discord": 8.042536735534668
+      },
+      "shift_direction_cosine_mean": 0.3897419571876526,
+      "shift_direction_cosine_min": 0.14444375038146973,
+      "procrustes_rel_residual": 0.17368493974208832,
+      "centroid_cosine_mean": 0.37174790501594546,
+      "centroid_cosine_per_app": {
+        "youtube": 0.19545067846775055,
+        "google-drive": 0.41562455892562866,
+        "google-docs": 0.5175668597221375,
+        "spotify": 0.24031297862529755,
+        "discord": 0.48978444933891296
+      },
+      "paired_sessions_for_cka": 199,
+      "cka_linear_std": 0.8293187197081501,
+      "cka_rbf_std": 0.830665965220533,
+      "cka_linear_raw": 0.8644850155946378,
+      "cka_rbf_raw": 0.8585235894024615,
+      "oracle_39round": {
+        "target_only_lr_f1": 0.987689323485683,
+        "target_only_mlp_f1": 0.9894510180279081,
+        "base_plus_target_lr_f1": 0.9759069907402143,
+        "base_plus_target_mlp_f1": 0.9848955643438011,
+        "target_only_lr_chosen": {
+          "C": 10.0,
+          "class_weight": null
+        }
+      }
+    },
+    "LOSS1": {
+      "flows": 578,
+      "orig_base_lr_f1": 0.9816569447954923,
+      "global_translation_recovery_f1": 0.9816569447954923,
+      "global_translation_gain_pp": 0.0,
+      "nc_base_centroid_f1": 0.9393760337550848,
+      "nc_own_centroid_f1": 0.9414254169562245,
+      "intra_var_trace": 78.69116020202637,
+      "intra_var_per_app": {
+        "youtube": 75.06132507324219,
+        "google-drive": 27.156774520874023,
+        "google-docs": 62.88336944580078,
+        "spotify": 112.06092071533203,
+        "discord": 116.29341125488281
+      },
+      "intra_radius_mean": 8.394481658935547,
+      "inter_margin_mean": 10.014911413325171,
+      "inter_margin_min": 7.043515475463554,
+      "closest_pair": "google-drive--google-docs",
+      "pair_margins": {
+        "drive_docs": 7.043515475463554,
+        "docs_youtube": 8.202702449080288,
+        "drive_youtube": 7.050578659545693
+      },
+      "fisher_ratio": 0.5311450120829687,
+      "min_margin_over_radius": 0.8390649669197918,
+      "silhouette_overall": 0.08422384411096573,
+      "silhouette_balanced": 0.1277748660184443,
+      "silhouette_per_app": {
+        "youtube": -0.0019029523245990276,
+        "google-drive": 0.38980454206466675,
+        "google-docs": 0.03934408724308014,
+        "spotify": 0.07481219619512558,
+        "discord": 0.13681645691394806
+      },
+      "shift_magnitude_mean": 1.3214415311813354,
+      "shift_magnitude_per_app": {
+        "youtube": 0.6998215317726135,
+        "google-drive": 1.2194157838821411,
+        "google-docs": 2.1526107788085938,
+        "spotify": 1.5943139791488647,
+        "discord": 0.9410456418991089
+      },
+      "shift_direction_cosine_mean": 0.031625665724277496,
+      "shift_direction_cosine_min": -0.15654800832271576,
+      "procrustes_rel_residual": 0.04497428238391876,
+      "centroid_cosine_mean": 0.7316212296485901,
+      "centroid_cosine_per_app": {
+        "youtube": 0.6773837208747864,
+        "google-drive": 0.901131272315979,
+        "google-docs": 0.8130629658699036,
+        "spotify": 0.6213294863700867,
+        "discord": 0.6451987028121948
+      },
+      "paired_sessions_for_cka": 199,
+      "cka_linear_std": 0.8885173193364916,
+      "cka_rbf_std": 0.8915860769971041,
+      "cka_linear_raw": 0.9171956885991679,
+      "cka_rbf_raw": 0.9152425025906018,
+      "oracle_39round": {
+        "target_only_lr_f1": 0.9846413776568574,
+        "target_only_mlp_f1": 0.9831980699293684,
+        "base_plus_target_lr_f1": 0.9800618205798062,
+        "base_plus_target_mlp_f1": 0.9861601926226141,
+        "target_only_lr_chosen": {
+          "C": 1.0,
+          "class_weight": "balanced"
+        }
+      }
+    },
+    "LOSS5": {
+      "flows": 594,
+      "orig_base_lr_f1": 0.9058972719347652,
+      "global_translation_recovery_f1": 0.9000746484421664,
+      "global_translation_gain_pp": -0.5822623492598766,
+      "nc_base_centroid_f1": 0.8719846022333841,
+      "nc_own_centroid_f1": 0.8449145026096578,
+      "intra_var_trace": 91.54234390258789,
+      "intra_var_per_app": {
+        "youtube": 94.96245574951172,
+        "google-drive": 49.081546783447266,
+        "google-docs": 74.94708251953125,
+        "spotify": 120.00833129882812,
+        "discord": 118.7123031616211
+      },
+      "intra_radius_mean": 9.201228618621826,
+      "inter_margin_mean": 9.009645070559094,
+      "inter_margin_min": 5.436173398431184,
+      "closest_pair": "google-drive--google-docs",
+      "pair_margins": {
+        "drive_docs": 5.436173398431184,
+        "docs_youtube": 6.654923581849851,
+        "drive_youtube": 6.0349363092554364
+      },
+      "fisher_ratio": 0.37686864645080015,
+      "min_margin_over_radius": 0.5908095129197455,
+      "silhouette_overall": 0.04847194626927376,
+      "silhouette_balanced": 0.07424918673932553,
+      "silhouette_per_app": {
+        "youtube": -0.042046960443258286,
+        "google-drive": 0.23741358518600464,
+        "google-docs": -0.012315521016716957,
+        "spotify": 0.059889812022447586,
+        "discord": 0.12830501794815063
+      },
+      "shift_magnitude_mean": 2.28877592086792,
+      "shift_magnitude_per_app": {
+        "youtube": 1.587997317314148,
+        "google-drive": 2.0407776832580566,
+        "google-docs": 3.680447578430176,
+        "spotify": 2.544403314590454,
+        "discord": 1.5902531147003174
+      },
+      "shift_direction_cosine_mean": 0.05176587775349617,
+      "shift_direction_cosine_min": -0.09282033890485764,
+      "procrustes_rel_residual": 0.15102821588516235,
+      "centroid_cosine_mean": 0.6646593689918519,
+      "centroid_cosine_per_app": {
+        "youtube": 0.5815890431404114,
+        "google-drive": 0.8215948939323425,
+        "google-docs": 0.7275463938713074,
+        "spotify": 0.5587378740310669,
+        "discord": 0.6338286399841309
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 0.8355259680558619,
+      "cka_rbf_std": 0.8411687235593388,
+      "cka_linear_raw": 0.8721162194366294,
+      "cka_rbf_raw": 0.8715146100952114,
+      "oracle_39round": {
+        "target_only_lr_f1": 0.9649040693838998,
+        "target_only_mlp_f1": 0.9550432849802017,
+        "base_plus_target_lr_f1": 0.9400357450768408,
+        "base_plus_target_mlp_f1": 0.9569449904050664,
+        "target_only_lr_chosen": {
+          "C": 1.0,
+          "class_weight": "balanced"
+        }
+      }
+    },
+    "JIT5": {
+      "flows": 579,
+      "orig_base_lr_f1": 0.9710152733710506,
+      "global_translation_recovery_f1": 0.9720089559563243,
+      "global_translation_gain_pp": 0.09936825852736586,
+      "nc_base_centroid_f1": 0.9339331208927671,
+      "nc_own_centroid_f1": 0.932154437080755,
+      "intra_var_trace": 93.45939178466797,
+      "intra_var_per_app": {
+        "youtube": 80.42582702636719,
+        "google-drive": 69.55555725097656,
+        "google-docs": 79.24967956542969,
+        "spotify": 122.33600616455078,
+        "discord": 115.72988891601562
+      },
+      "intra_radius_mean": 9.427558135986327,
+      "inter_margin_mean": 9.861960435130786,
+      "inter_margin_min": 6.942932085615955,
+      "closest_pair": "google-drive--google-docs",
+      "pair_margins": {
+        "drive_docs": 6.942932085615955,
+        "docs_youtube": 9.335219233068218,
+        "drive_youtube": 7.645410969691517
+      },
+      "fisher_ratio": 0.4299031387121932,
+      "min_margin_over_radius": 0.736450731511673,
+      "silhouette_overall": 0.11049450188875198,
+      "silhouette_balanced": 0.10754212737083435,
+      "silhouette_per_app": {
+        "youtube": 0.12819518148899078,
+        "google-drive": 0.128778338432312,
+        "google-docs": 0.08233746141195297,
+        "spotify": 0.055741630494594574,
+        "discord": 0.1426580250263214
+      },
+      "shift_magnitude_mean": 3.47112774848938,
+      "shift_magnitude_per_app": {
+        "youtube": 1.6928813457489014,
+        "google-drive": 4.901184558868408,
+        "google-docs": 4.421318054199219,
+        "spotify": 3.7129156589508057,
+        "discord": 2.6273396015167236
+      },
+      "shift_direction_cosine_mean": 0.16958843171596527,
+      "shift_direction_cosine_min": -0.12354977428913116,
+      "procrustes_rel_residual": 0.09734104573726654,
+      "centroid_cosine_mean": 0.641350394487381,
+      "centroid_cosine_per_app": {
+        "youtube": 0.6336821913719177,
+        "google-drive": 0.7166608572006226,
+        "google-docs": 0.7413575053215027,
+        "spotify": 0.49680295586586,
+        "discord": 0.618248462677002
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 0.8174136484528913,
+      "cka_rbf_std": 0.834950182232759,
+      "cka_linear_raw": 0.8588075218047856,
+      "cka_rbf_raw": 0.8646767037815061
+    },
+    "JIT20": {
+      "flows": 588,
+      "orig_base_lr_f1": 0.8971394001536707,
+      "global_translation_recovery_f1": 0.8967112774269553,
+      "global_translation_gain_pp": -0.04281227267153298,
+      "nc_base_centroid_f1": 0.8362049930587615,
+      "nc_own_centroid_f1": 0.8377994282944778,
+      "intra_var_trace": 90.84130096435547,
+      "intra_var_per_app": {
+        "youtube": 78.15629577636719,
+        "google-drive": 65.86824035644531,
+        "google-docs": 76.62976837158203,
+        "spotify": 112.31159210205078,
+        "discord": 121.24060821533203
+      },
+      "intra_radius_mean": 9.22271146774292,
+      "inter_margin_mean": 9.72479241751454,
+      "inter_margin_min": 5.587455613591228,
+      "closest_pair": "youtube--google-drive",
+      "pair_margins": {
+        "drive_docs": 6.713233890450996,
+        "docs_youtube": 8.0868976162527,
+        "drive_youtube": 5.587455613591228
+      },
+      "fisher_ratio": 0.43735133958877614,
+      "min_margin_over_radius": 0.6058365409276595,
+      "silhouette_overall": 0.09944916516542435,
+      "silhouette_balanced": 0.09760784208774567,
+      "silhouette_per_app": {
+        "youtube": 0.06768498569726944,
+        "google-drive": 0.10496217012405396,
+        "google-docs": 0.06769458949565887,
+        "spotify": 0.1238887757062912,
+        "discord": 0.12380868941545486
+      },
+      "shift_magnitude_mean": 3.987534761428833,
+      "shift_magnitude_per_app": {
+        "youtube": 3.0033276081085205,
+        "google-drive": 3.758249282836914,
+        "google-docs": 3.977471351623535,
+        "spotify": 5.691467761993408,
+        "discord": 3.5071582794189453
+      },
+      "shift_direction_cosine_mean": 0.08467473089694977,
+      "shift_direction_cosine_min": -0.1447579264640808,
+      "procrustes_rel_residual": 0.12286955863237381,
+      "centroid_cosine_mean": 0.624410206079483,
+      "centroid_cosine_per_app": {
+        "youtube": 0.6309413909912109,
+        "google-drive": 0.7328422665596008,
+        "google-docs": 0.7409385442733765,
+        "spotify": 0.4338841736316681,
+        "discord": 0.5834446549415588
+      },
+      "paired_sessions_for_cka": 200,
+      "cka_linear_std": 0.8060554363892235,
+      "cka_rbf_std": 0.8083545833245063,
+      "cka_linear_raw": 0.8522992137087779,
+      "cka_rbf_raw": 0.847118504713971,
+      "oracle_39round": {
+        "target_only_lr_f1": 0.9976765676567656,
+        "target_only_mlp_f1": 0.9838338171906743,
+        "base_plus_target_lr_f1": 0.960479867053919,
+        "base_plus_target_mlp_f1": 0.993886573196918,
+        "target_only_lr_chosen": {
+          "C": 1.0,
+          "class_weight": "balanced"
+        }
+      }
+    }
+  },
+  "packet_shift": {
+    "BASE-test": {
+      "macro": {
+        "dir_lev_to_base_mean": 3.5419878394540296,
+        "dir_lev_to_base_std": 2.2307540579814154,
+        "dir_lev_within_cond_mean": 4.771490656236418,
+        "pos_size_l1_to_base": 145.64373321533202,
+        "pos_size_match_20b": 0.7215852952737796,
+        "bag_of_sizes_cosine": 0.9840328458884574,
+        "large_pkt_index_std": 0.15169923295283594
+      },
+      "per_app": {
+        "youtube": {
+          "dir_lev_to_base_mean": 5.847290640394089,
+          "dir_lev_to_base_std": 2.7670350209481946,
+          "dir_lev_within_cond_mean": 7.200564971751413,
+          "pos_size_l1_to_base": 276.61279296875,
+          "pos_size_match_20b": 0.545648604269294,
+          "bag_of_sizes_cosine": 0.973997834614765,
+          "large_pkt_index_std": 0.11209227038342208
+        },
+        "google-drive": {
+          "dir_lev_to_base_mean": 1.15,
+          "dir_lev_to_base_std": 1.061838029079765,
+          "dir_lev_within_cond_mean": 1.655128205128205,
+          "pos_size_l1_to_base": 44.80416488647461,
+          "pos_size_match_20b": 0.9508333333333333,
+          "bag_of_sizes_cosine": 0.997854704098209,
+          "large_pkt_index_std": 0.0
+        },
+        "google-docs": {
+          "dir_lev_to_base_mean": 0.925,
+          "dir_lev_to_base_std": 0.9324028099485759,
+          "dir_lev_within_cond_mean": 1.391025641025641,
+          "pos_size_l1_to_base": 41.40583419799805,
+          "pos_size_match_20b": 0.9483333333333334,
+          "bag_of_sizes_cosine": 0.9978025410195421,
+          "large_pkt_index_std": 0.0
+        },
+        "spotify": {
+          "dir_lev_to_base_mean": 4.3618421052631575,
+          "dir_lev_to_base_std": 2.637156917335068,
+          "dir_lev_within_cond_mean": 6.176271186440678,
+          "pos_size_l1_to_base": 144.78640747070312,
+          "pos_size_match_20b": 0.6274122807017544,
+          "bag_of_sizes_cosine": 0.9740251226831687,
+          "large_pkt_index_std": 0.1292185952864582
+        },
+        "discord": {
+          "dir_lev_to_base_mean": 5.425806451612903,
+          "dir_lev_to_base_std": 3.7553375125954744,
+          "dir_lev_within_cond_mean": 7.4344632768361585,
+          "pos_size_l1_to_base": 220.60946655273438,
+          "pos_size_match_20b": 0.5356989247311827,
+          "bag_of_sizes_cosine": 0.976484027026602,
+          "large_pkt_index_std": 0.5171852990942994
+        }
+      }
+    },
+    "RTT100": {
+      "macro": {
+        "dir_lev_to_base_mean": 4.476631091421668,
+        "dir_lev_to_base_std": 1.4632073370820262,
+        "dir_lev_within_cond_mean": 4.29825110363915,
+        "pos_size_l1_to_base": 184.98649864196778,
+        "pos_size_match_20b": 0.6537314579984737,
+        "bag_of_sizes_cosine": 0.9690990564738419,
+        "large_pkt_index_std": 0.144572575534932
+      },
+      "per_app": {
+        "youtube": {
+          "dir_lev_to_base_mean": 6.335078534031414,
+          "dir_lev_to_base_std": 1.5762553773975885,
+          "dir_lev_within_cond_mean": 6.989830508474577,
+          "pos_size_l1_to_base": 245.23629760742188,
+          "pos_size_match_20b": 0.5394415357766144,
+          "bag_of_sizes_cosine": 0.9591376850597699,
+          "large_pkt_index_std": 0.08237643086356682
+        },
+        "google-drive": {
+          "dir_lev_to_base_mean": 0.625,
+          "dir_lev_to_base_std": 0.9134412953222555,
+          "dir_lev_within_cond_mean": 1.0461538461538462,
+          "pos_size_l1_to_base": 18.21416664123535,
+          "pos_size_match_20b": 0.975,
+          "bag_of_sizes_cosine": 0.9978887901666628,
+          "large_pkt_index_std": 0.0
+        },
+        "google-docs": {
+          "dir_lev_to_base_mean": 1.0256410256410255,
+          "dir_lev_to_base_std": 0.9469838621856097,
+          "dir_lev_within_cond_mean": 1.3535762483130904,
+          "pos_size_l1_to_base": 32.64700698852539,
+          "pos_size_match_20b": 0.9444444444444444,
+          "bag_of_sizes_cosine": 0.9978605732407004,
+          "large_pkt_index_std": 0.0
+        },
+        "spotify": {
+          "dir_lev_to_base_mean": 7.25,
+          "dir_lev_to_base_std": 1.2780633575632885,
+          "dir_lev_within_cond_mean": 4.175706214689265,
+          "pos_size_l1_to_base": 342.44976806640625,
+          "pos_size_match_20b": 0.3655405405405405,
+          "bag_of_sizes_cosine": 0.9245704964477908,
+          "large_pkt_index_std": 0.05405405405405405
+        },
+        "discord": {
+          "dir_lev_to_base_mean": 7.147435897435898,
+          "dir_lev_to_base_std": 2.6012927929413885,
+          "dir_lev_within_cond_mean": 7.925988700564972,
+          "pos_size_l1_to_base": 286.38525390625,
+          "pos_size_match_20b": 0.4442307692307692,
+          "bag_of_sizes_cosine": 0.9660377374542853,
+          "large_pkt_index_std": 0.5864323927570391
+        }
+      }
+    },
+    "RTT200": {
+      "macro": {
+        "dir_lev_to_base_mean": 5.992908443623024,
+        "dir_lev_to_base_std": 1.122031850477269,
+        "dir_lev_within_cond_mean": 4.036969738557607,
+        "pos_size_l1_to_base": 403.00157165527344,
+        "pos_size_match_20b": 0.39531162001335984,
+        "bag_of_sizes_cosine": 0.960272828387341,
+        "large_pkt_index_std": 0.14073466913810928
+      },
+      "per_app": {
+        "youtube": {
+          "dir_lev_to_base_mean": 6.622549019607843,
+          "dir_lev_to_base_std": 1.43816378452751,
+          "dir_lev_within_cond_mean": 6.768361581920904,
+          "pos_size_l1_to_base": 251.51258850097656,
+          "pos_size_match_20b": 0.5344771241830065,
+          "bag_of_sizes_cosine": 0.9624757918891365,
+          "large_pkt_index_std": 0.10390923591885388
+        },
+        "google-drive": {
+          "dir_lev_to_base_mean": 3.923076923076923,
+          "dir_lev_to_base_std": 0.5722029129338819,
+          "dir_lev_within_cond_mean": 0.9838056680161943,
+          "pos_size_l1_to_base": 555.0354614257812,
+          "pos_size_match_20b": 0.36153846153846153,
+          "bag_of_sizes_cosine": 0.9930670717364399,
+          "large_pkt_index_std": 0.0
+        },
+        "google-docs": {
+          "dir_lev_to_base_mean": 4.0,
+          "dir_lev_to_base_std": 0.0,
+          "dir_lev_within_cond_mean": 0.5230769230769231,
+          "pos_size_l1_to_base": 505.1541748046875,
+          "pos_size_match_20b": 0.36666666666666664,
+          "bag_of_sizes_cosine": 0.9947406702707235,
+          "large_pkt_index_std": 0.0
+        },
+        "spotify": {
+          "dir_lev_to_base_mean": 7.256944444444445,
+          "dir_lev_to_base_std": 1.3680203041143562,
+          "dir_lev_within_cond_mean": 3.6785310734463277,
+          "pos_size_l1_to_base": 386.9659729003906,
+          "pos_size_match_20b": 0.3148148148148148,
+          "bag_of_sizes_cosine": 0.88734273037459,
+          "large_pkt_index_std": 0.0
+        },
+        "discord": {
+          "dir_lev_to_base_mean": 8.161971830985916,
+          "dir_lev_to_base_std": 2.2317722508105966,
+          "dir_lev_within_cond_mean": 8.231073446327684,
+          "pos_size_l1_to_base": 316.33966064453125,
+          "pos_size_match_20b": 0.39906103286384975,
+          "bag_of_sizes_cosine": 0.963737877665815,
+          "large_pkt_index_std": 0.5997641097716925
+        }
+      }
+    },
+    "BW1": {
+      "macro": {
+        "dir_lev_to_base_mean": 7.576657448025939,
+        "dir_lev_to_base_std": 1.3647086356054987,
+        "dir_lev_within_cond_mean": 5.7896392872664055,
+        "pos_size_l1_to_base": 359.13714599609375,
+        "pos_size_match_20b": 0.4299175938288088,
+        "bag_of_sizes_cosine": 0.9479024180077215,
+        "large_pkt_index_std": 0.11417572744149251
+      },
+      "per_app": {
+        "youtube": {
+          "dir_lev_to_base_mean": 8.061224489795919,
+          "dir_lev_to_base_std": 1.5788762463553032,
+          "dir_lev_within_cond_mean": 7.223728813559322,
+          "pos_size_l1_to_base": 400.541259765625,
+          "pos_size_match_20b": 0.353968253968254,
+          "bag_of_sizes_cosine": 0.963383567023161,
+          "large_pkt_index_std": 0.17405751530517447
+        },
+        "google-drive": {
+          "dir_lev_to_base_mean": 4.325,
+          "dir_lev_to_base_std": 1.5229494410518032,
+          "dir_lev_within_cond_mean": 2.776923076923077,
+          "pos_size_l1_to_base": 356.30499267578125,
+          "pos_size_match_20b": 0.5433333333333333,
+          "bag_of_sizes_cosine": 0.9953802621675241,
+          "large_pkt_index_std": 0.0
+        },
+        "google-docs": {
+          "dir_lev_to_base_mean": 5.55,
+          "dir_lev_to_base_std": 1.16081867662439,
+          "dir_lev_within_cond_mean": 3.1435897435897435,
+          "pos_size_l1_to_base": 324.6925048828125,
+          "pos_size_match_20b": 0.5608333333333333,
+          "bag_of_sizes_cosine": 0.9926697151292536,
+          "large_pkt_index_std": 0.0
+        },
+        "spotify": {
+          "dir_lev_to_base_mean": 9.292857142857143,
+          "dir_lev_to_base_std": 1.186209018990622,
+          "dir_lev_within_cond_mean": 7.5875706214689265,
+          "pos_size_l1_to_base": 341.52142333984375,
+          "pos_size_match_20b": 0.38023809523809526,
+          "bag_of_sizes_cosine": 0.8973000417854483,
+          "large_pkt_index_std": 0.16528337516008193
+        },
+        "discord": {
+          "dir_lev_to_base_mean": 10.654205607476635,
+          "dir_lev_to_base_std": 1.3746897950053754,
+          "dir_lev_within_cond_mean": 8.21638418079096,
+          "pos_size_l1_to_base": 372.62554931640625,
+          "pos_size_match_20b": 0.31121495327102805,
+          "bag_of_sizes_cosine": 0.8907785039332206,
+          "large_pkt_index_std": 0.2315377467422062
+        }
+      }
+    },
+    "LOSS1": {
+      "macro": {
+        "dir_lev_to_base_mean": 4.00383993390702,
+        "dir_lev_to_base_std": 2.50860793768604,
+        "dir_lev_within_cond_mean": 5.286797273496649,
+        "pos_size_l1_to_base": 172.99641876220704,
+        "pos_size_match_20b": 0.688021328094241,
+        "bag_of_sizes_cosine": 0.9817984789743015,
+        "large_pkt_index_std": 0.14909675113559534
+      },
+      "per_app": {
+        "youtube": {
+          "dir_lev_to_base_mean": 5.995073891625616,
+          "dir_lev_to_base_std": 2.5490219063925466,
+          "dir_lev_within_cond_mean": 7.471751412429379,
+          "pos_size_l1_to_base": 282.81591796875,
+          "pos_size_match_20b": 0.532512315270936,
+          "bag_of_sizes_cosine": 0.9713605772326583,
+          "large_pkt_index_std": 0.11831779004697418
+        },
+        "google-drive": {
+          "dir_lev_to_base_mean": 1.875,
+          "dir_lev_to_base_std": 1.8191687662226395,
+          "dir_lev_within_cond_mean": 2.6961538461538463,
+          "pos_size_l1_to_base": 88.28416442871094,
+          "pos_size_match_20b": 0.8966666666666666,
+          "bag_of_sizes_cosine": 0.9959218016115894,
+          "large_pkt_index_std": 0.0
+        },
+        "google-docs": {
+          "dir_lev_to_base_mean": 2.1794871794871793,
+          "dir_lev_to_base_std": 2.182351059584945,
+          "dir_lev_within_cond_mean": 3.2186234817813766,
+          "pos_size_l1_to_base": 125.16068267822266,
+          "pos_size_match_20b": 0.8555555555555555,
+          "bag_of_sizes_cosine": 0.9956680797567997,
+          "large_pkt_index_std": 0.0
+        },
+        "spotify": {
+          "dir_lev_to_base_mean": 4.2101449275362315,
+          "dir_lev_to_base_std": 2.4714394636475054,
+          "dir_lev_within_cond_mean": 5.450282485875706,
+          "pos_size_l1_to_base": 135.2768096923828,
+          "pos_size_match_20b": 0.6374396135265701,
+          "bag_of_sizes_cosine": 0.9787933717295499,
+          "large_pkt_index_std": 0.10671846393417643
+        },
+        "discord": {
+          "dir_lev_to_base_mean": 5.7594936708860756,
+          "dir_lev_to_base_std": 3.5210584925825628,
+          "dir_lev_within_cond_mean": 7.597175141242938,
+          "pos_size_l1_to_base": 233.44451904296875,
+          "pos_size_match_20b": 0.5179324894514767,
+          "bag_of_sizes_cosine": 0.96724856454091,
+          "large_pkt_index_std": 0.5204475016968262
+        }
+      }
+    },
+    "LOSS5": {
+      "macro": {
+        "dir_lev_to_base_mean": 5.27774636585623,
+        "dir_lev_to_base_std": 2.804456389182495,
+        "dir_lev_within_cond_mean": 6.795337976065549,
+        "pos_size_l1_to_base": 231.59826049804687,
+        "pos_size_match_20b": 0.612879105017518,
+        "bag_of_sizes_cosine": 0.9711173870972208,
+        "large_pkt_index_std": 0.17652566725432672
+      },
+      "per_app": {
+        "youtube": {
+          "dir_lev_to_base_mean": 6.735159817351598,
+          "dir_lev_to_base_std": 2.0525507790273574,
+          "dir_lev_within_cond_mean": 8.045197740112995,
+          "pos_size_l1_to_base": 307.9021301269531,
+          "pos_size_match_20b": 0.4802130898021309,
+          "bag_of_sizes_cosine": 0.9693791023225936,
+          "large_pkt_index_std": 0.11583742825230105
+        },
+        "google-drive": {
+          "dir_lev_to_base_mean": 3.3658536585365852,
+          "dir_lev_to_base_std": 3.2963845498569184,
+          "dir_lev_within_cond_mean": 5.092682926829268,
+          "pos_size_l1_to_base": 180.72723388671875,
+          "pos_size_match_20b": 0.791869918699187,
+          "bag_of_sizes_cosine": 0.9912435441403706,
+          "large_pkt_index_std": 0.08680551424415701
+        },
+        "google-docs": {
+          "dir_lev_to_base_mean": 4.05,
+          "dir_lev_to_base_std": 2.880538144166815,
+          "dir_lev_within_cond_mean": 5.546153846153846,
+          "pos_size_l1_to_base": 227.86917114257812,
+          "pos_size_match_20b": 0.7358333333333333,
+          "bag_of_sizes_cosine": 0.9881974263358877,
+          "large_pkt_index_std": 0.07264831572567788
+        },
+        "spotify": {
+          "dir_lev_to_base_mean": 5.33587786259542,
+          "dir_lev_to_base_std": 2.491545052460668,
+          "dir_lev_within_cond_mean": 6.431638418079096,
+          "pos_size_l1_to_base": 166.0240478515625,
+          "pos_size_match_20b": 0.5918575063613232,
+          "bag_of_sizes_cosine": 0.9702126367123103,
+          "large_pkt_index_std": 0.10298272949032093
+        },
+        "discord": {
+          "dir_lev_to_base_mean": 6.901840490797546,
+          "dir_lev_to_base_std": 3.301263420400716,
+          "dir_lev_within_cond_mean": 8.861016949152543,
+          "pos_size_l1_to_base": 275.4687194824219,
+          "pos_size_match_20b": 0.46462167689161554,
+          "bag_of_sizes_cosine": 0.9365542259749416,
+          "large_pkt_index_std": 0.5043543485591767
+        }
+      }
+    },
+    "JIT20": {
+      "macro": {
+        "dir_lev_to_base_mean": 6.310937293729373,
+        "dir_lev_to_base_std": 1.9237594407354794,
+        "dir_lev_within_cond_mean": 6.65464146023468,
+        "pos_size_l1_to_base": 242.68802490234376,
+        "pos_size_match_20b": 0.587579013285944,
+        "bag_of_sizes_cosine": 0.9707474608881175,
+        "large_pkt_index_std": 0.15576668098106428
+      },
+      "per_app": {
+        "youtube": {
+          "dir_lev_to_base_mean": 7.198019801980198,
+          "dir_lev_to_base_std": 2.0920396129572065,
+          "dir_lev_within_cond_mean": 8.208474576271186,
+          "pos_size_l1_to_base": 294.0508117675781,
+          "pos_size_match_20b": 0.51006600660066,
+          "bag_of_sizes_cosine": 0.960188047048493,
+          "large_pkt_index_std": 0.09678467523838402
+        },
+        "google-drive": {
+          "dir_lev_to_base_mean": 4.725,
+          "dir_lev_to_base_std": 1.673133288175213,
+          "dir_lev_within_cond_mean": 5.152564102564103,
+          "pos_size_l1_to_base": 155.15415954589844,
+          "pos_size_match_20b": 0.7891666666666667,
+          "bag_of_sizes_cosine": 0.9941360397228796,
+          "large_pkt_index_std": 0.0
+        },
+        "google-docs": {
+          "dir_lev_to_base_mean": 4.525,
+          "dir_lev_to_base_std": 1.788679680658334,
+          "dir_lev_within_cond_mean": 5.069230769230769,
+          "pos_size_l1_to_base": 166.2274932861328,
+          "pos_size_match_20b": 0.7875,
+          "bag_of_sizes_cosine": 0.9947393125230792,
+          "large_pkt_index_std": 0.0
+        },
+        "spotify": {
+          "dir_lev_to_base_mean": 7.44,
+          "dir_lev_to_base_std": 1.512084653714864,
+          "dir_lev_within_cond_mean": 5.86497175141243,
+          "pos_size_l1_to_base": 314.9662170410156,
+          "pos_size_match_20b": 0.3857777777777778,
+          "bag_of_sizes_cosine": 0.951876890011744,
+          "large_pkt_index_std": 0.08314794192830981
+        },
+        "discord": {
+          "dir_lev_to_base_mean": 7.666666666666667,
+          "dir_lev_to_base_std": 2.5528599681717794,
+          "dir_lev_within_cond_mean": 8.977966101694916,
+          "pos_size_l1_to_base": 283.04144287109375,
+          "pos_size_match_20b": 0.4653846153846154,
+          "bag_of_sizes_cosine": 0.9527970151343914,
+          "large_pkt_index_std": 0.5989007877386275
+        }
+      }
+    }
+  },
+  "provenance": {
+    "created": "2026-12-01T22:40:02+0900",
+    "argv": [
+      "scripts/analyze_loss_geometry.py",
+      "data/controlled/main",
+      "--side",
+      "c",
+      "--device",
+      "cpu"
+    ],
+    "environment": {
+      "python": "3.12.3",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages": {
+        "torch": "2.14.1+cu126",
+        "numpy": "2.5.5",
+        "scikit-learn": "1.9.1",
+        "cesnet-datazoo": "0.2.0",
+        "cesnet-models": "0.4.1"
+      },
+      "torch_cuda": "12.6",
+      "cudnn": 91002,
+      "gpus": [
+        "NVIDIA GeForce RTX 2060 SUPER"
+      ],
+      "nvidia_driver": "580.178.04",
+      "uv_lock_sha256": "d28e17daecdbc1ffbd3ed0858270bc9c5a36748cd54d3fd8fab6451858f75e92"
+    },
+    "files": {
+      "flows": {
+        "path": "data/controlled/main/flows_c.npz",
+        "exists": true,
+        "bytes": 1188450,
+        "mtime": "2026-11-28T10:27:15+0900",
+        "sha256": "206f5e6191fafb8efe0f6f5d573f9e5df5cc2448f90747aef8f0df43ec6e7574"
+      },
+      "main_result": {
+        "path": "data/controlled/main/main_result_c.json",
+        "exists": true,
+        "bytes": 48281,
+        "mtime": "2026-11-28T10:28:41+0900",
+        "sha256": "1fe5321aad56808aea614a39cc97ba400e294bf9ced124eb870d128b2ef34fa5"
+      },
+      "p2s_checkpoint": {
+        "path": "checkpoints/cesnet_l_p2s_transformer_k30_nofs_demb_e15.pt",
+        "exists": true,
+        "bytes": 3591221,
+        "mtime": "2026-11-25T01:09:26+0900",
+        "sha256": "886fb96190363daeb3af7131efaaacdede5db652dda9d1b968ce9c7d6454e363"
+      },
+      "model_dir": {
+        "path": "checkpoints/pretrained",
+        "exists": true,
+        "directory": true,
+        "files": {
+          "30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth": {
+            "bytes": 7179018,
+            "mtime": "2026-11-21T22:31:05+0900",
+            "sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4"
+          },
+          "mmv2_CESNET_QUIC22_Week44.pth": {
+            "bytes": 9104817,
+            "mtime": "2026-11-21T22:10:18+0900",
+            "sha256": "8c42f8a1e04ab0351842baa2bf4b35125ec6b0d5b329fb61d63e603bf1f770ce"
+          }
+        }
+      }
+    }
+  }
+}

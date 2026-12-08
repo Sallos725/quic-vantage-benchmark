@@ -1,0 +1,1095 @@
+{
+ "test_period": "W-2022-45",
+ "test_size": "XS",
+ "cesnet_dataset": "quic22",
+ "data_seed": 42,
+ "perturb_seed": 0,
+ "data": {
+  "flows": 200000,
+  "load_time_s": 2.2,
+  "first_ipt_zero_share": 1.0,
+  "ipt_integer_share": 1.0,
+  "dir_values": [
+   -1.0,
+   0.0,
+   1.0
+  ],
+  "padded_flow_share": 0.5932,
+  "mean_packets": 23.1,
+  "max_size": 1472.0
+ },
+ "conditions": [
+  {
+   "condition": "clean",
+   "flows_changed_share": 0.0,
+   "check": {},
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 88.494,
+     "macro_f1": 84.226
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 88.509,
+     "macro_f1": 83.916
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.758,
+     "macro_f1": 83.976
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 88.314,
+     "macro_f1": 83.461
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 88.264,
+     "macro_f1": 83.767
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 88.86,
+     "macro_f1": 84.619
+    }
+   ]
+  },
+  {
+   "condition": "delay_server:10",
+   "flows_changed_share": 1.0,
+   "check": {
+    "gaps_changed_per_flow": 4.577,
+    "mean_increase_on_changed_gaps_ms": 10.0
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 87.804,
+     "macro_f1": 83.342
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 87.0,
+     "macro_f1": 82.348
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 87.779,
+     "macro_f1": 82.547
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 87.661,
+     "macro_f1": 82.013
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 87.467,
+     "macro_f1": 82.634
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 88.047,
+     "macro_f1": 83.125
+    }
+   ]
+  },
+  {
+   "condition": "delay_server:50",
+   "flows_changed_share": 1.0,
+   "check": {
+    "gaps_changed_per_flow": 4.577,
+    "mean_increase_on_changed_gaps_ms": 50.0
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 85.148,
+     "macro_f1": 78.666
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 84.743,
+     "macro_f1": 77.872
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 85.79,
+     "macro_f1": 77.875
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 85.672,
+     "macro_f1": 78.217
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 85.884,
+     "macro_f1": 79.066
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 85.23,
+     "macro_f1": 78.014
+    }
+   ]
+  },
+  {
+   "condition": "delay_server:100",
+   "flows_changed_share": 1.0,
+   "check": {
+    "gaps_changed_per_flow": 4.577,
+    "mean_increase_on_changed_gaps_ms": 100.0
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 81.862,
+     "macro_f1": 73.069
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 82.331,
+     "macro_f1": 73.015
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 83.196,
+     "macro_f1": 72.876
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 83.241,
+     "macro_f1": 72.602
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 83.617,
+     "macro_f1": 75.239
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 83.406,
+     "macro_f1": 74.185
+    }
+   ]
+  },
+  {
+   "condition": "delay_server:300",
+   "flows_changed_share": 1.0,
+   "check": {
+    "gaps_changed_per_flow": 4.577,
+    "mean_increase_on_changed_gaps_ms": 300.0
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 81.298,
+     "macro_f1": 71.703
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 80.452,
+     "macro_f1": 70.499
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 82.248,
+     "macro_f1": 71.118
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 82.72,
+     "macro_f1": 70.873
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 82.169,
+     "macro_f1": 72.123
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 82.36,
+     "macro_f1": 71.878
+    }
+   ]
+  },
+  {
+   "condition": "delay_client:10",
+   "flows_changed_share": 0.9789,
+   "check": {
+    "gaps_changed_per_flow": 4.053,
+    "mean_increase_on_changed_gaps_ms": 10.0
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 88.376,
+     "macro_f1": 83.925
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 88.213,
+     "macro_f1": 83.383
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.604,
+     "macro_f1": 83.762
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 88.118,
+     "macro_f1": 83.301
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 88.115,
+     "macro_f1": 83.284
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 88.735,
+     "macro_f1": 84.454
+    }
+   ]
+  },
+  {
+   "condition": "delay_client:50",
+   "flows_changed_share": 0.9789,
+   "check": {
+    "gaps_changed_per_flow": 4.053,
+    "mean_increase_on_changed_gaps_ms": 50.0
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 87.461,
+     "macro_f1": 82.466
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 87.424,
+     "macro_f1": 82.515
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 87.692,
+     "macro_f1": 82.402
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 87.784,
+     "macro_f1": 83.051
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 87.687,
+     "macro_f1": 82.662
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 88.259,
+     "macro_f1": 83.842
+    }
+   ]
+  },
+  {
+   "condition": "delay_client:100",
+   "flows_changed_share": 0.9789,
+   "check": {
+    "gaps_changed_per_flow": 4.053,
+    "mean_increase_on_changed_gaps_ms": 100.0
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 86.803,
+     "macro_f1": 81.324
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 86.614,
+     "macro_f1": 81.216
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 87.003,
+     "macro_f1": 81.485
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 87.58,
+     "macro_f1": 82.48
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 87.256,
+     "macro_f1": 81.948
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 87.902,
+     "macro_f1": 83.085
+    }
+   ]
+  },
+  {
+   "condition": "delay_client:300",
+   "flows_changed_share": 0.9789,
+   "check": {
+    "gaps_changed_per_flow": 4.053,
+    "mean_increase_on_changed_gaps_ms": 300.0
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 86.024,
+     "macro_f1": 80.696
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 85.83,
+     "macro_f1": 80.42
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 86.222,
+     "macro_f1": 80.512
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 87.124,
+     "macro_f1": 82.053
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 87.02,
+     "macro_f1": 81.928
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 87.312,
+     "macro_f1": 82.383
+    }
+   ]
+  },
+  {
+   "condition": "jitter:5",
+   "flows_changed_share": 0.9979,
+   "check": {
+    "order_preserved_share": 1.0,
+    "mean_abs_ipt_change_ms": 1.002
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 88.503,
+     "macro_f1": 84.494
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 88.469,
+     "macro_f1": 83.683
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.769,
+     "macro_f1": 83.739
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 88.096,
+     "macro_f1": 82.505
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 87.944,
+     "macro_f1": 82.997
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 88.446,
+     "macro_f1": 83.232
+    }
+   ]
+  },
+  {
+   "condition": "jitter:20",
+   "flows_changed_share": 0.9995,
+   "check": {
+    "order_preserved_share": 1.0,
+    "mean_abs_ipt_change_ms": 3.188
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 88.23,
+     "macro_f1": 83.595
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 88.019,
+     "macro_f1": 82.777
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.51,
+     "macro_f1": 82.98
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 87.314,
+     "macro_f1": 80.456
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 87.126,
+     "macro_f1": 80.457
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 87.376,
+     "macro_f1": 80.376
+    }
+   ]
+  },
+  {
+   "condition": "jitter:50",
+   "flows_changed_share": 0.9998,
+   "check": {
+    "order_preserved_share": 1.0,
+    "mean_abs_ipt_change_ms": 6.014
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 87.413,
+     "macro_f1": 81.794
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 87.366,
+     "macro_f1": 81.145
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 87.736,
+     "macro_f1": 81.765
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 86.198,
+     "macro_f1": 78.68
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 85.954,
+     "macro_f1": 78.346
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 86.191,
+     "macro_f1": 77.869
+    }
+   ]
+  },
+  {
+   "condition": "reorder:5",
+   "flows_changed_share": 0.9981,
+   "check": {
+    "order_changed_share": 0.9696
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 88.121,
+     "macro_f1": 83.641
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 88.023,
+     "macro_f1": 82.865
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.231,
+     "macro_f1": 83.102
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 76.6,
+     "macro_f1": 65.233
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 77.83,
+     "macro_f1": 66.142
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 77.166,
+     "macro_f1": 65.397
+    }
+   ]
+  },
+  {
+   "condition": "reorder:20",
+   "flows_changed_share": 0.9996,
+   "check": {
+    "order_changed_share": 0.9863
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 86.777,
+     "macro_f1": 80.781
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 86.417,
+     "macro_f1": 79.836
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 87.073,
+     "macro_f1": 80.386
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 69.406,
+     "macro_f1": 53.504
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 71.533,
+     "macro_f1": 55.234
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 69.993,
+     "macro_f1": 54.244
+    }
+   ]
+  },
+  {
+   "condition": "reorder_client:1",
+   "flows_changed_share": 0.7823,
+   "check": {
+    "order_changed_share": 0.7823,
+    "server_sequence_unchanged_share": 1.0
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 88.418,
+     "macro_f1": 84.103
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 88.455,
+     "macro_f1": 83.712
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.629,
+     "macro_f1": 83.738
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 87.022,
+     "macro_f1": 81.579
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 87.067,
+     "macro_f1": 81.596
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 87.682,
+     "macro_f1": 82.666
+    }
+   ]
+  },
+  {
+   "condition": "reorder_client:5",
+   "flows_changed_share": 0.9967,
+   "check": {
+    "order_changed_share": 0.8916,
+    "server_sequence_unchanged_share": 1.0
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 88.332,
+     "macro_f1": 83.907
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 88.31,
+     "macro_f1": 83.239
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.51,
+     "macro_f1": 83.236
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 85.73,
+     "macro_f1": 78.402
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 85.848,
+     "macro_f1": 78.724
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 86.255,
+     "macro_f1": 78.772
+    }
+   ]
+  },
+  {
+   "condition": "reorder_client:10",
+   "flows_changed_share": 0.9982,
+   "check": {
+    "order_changed_share": 0.9656,
+    "server_sequence_unchanged_share": 1.0
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 87.923,
+     "macro_f1": 83.092
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 87.997,
+     "macro_f1": 82.752
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.225,
+     "macro_f1": 82.559
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 84.538,
+     "macro_f1": 75.449
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 84.876,
+     "macro_f1": 76.67
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 84.784,
+     "macro_f1": 75.616
+    }
+   ]
+  },
+  {
+   "condition": "reorder_client:20",
+   "flows_changed_share": 0.9992,
+   "check": {
+    "order_changed_share": 0.9845,
+    "server_sequence_unchanged_share": 1.0
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 87.229,
+     "macro_f1": 81.98
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 87.379,
+     "macro_f1": 81.385
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 87.564,
+     "macro_f1": 81.6
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 83.144,
+     "macro_f1": 72.764
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 83.577,
+     "macro_f1": 73.537
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 83.176,
+     "macro_f1": 71.804
+    }
+   ]
+  },
+  {
+   "condition": "loss:0.01",
+   "flows_changed_share": 0.2065,
+   "check": {
+    "mean_removed_per_flow": 0.2328,
+    "flows_with_removal_share": 0.2065
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 88.128,
+     "macro_f1": 83.494
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 88.159,
+     "macro_f1": 83.352
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.402,
+     "macro_f1": 83.019
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 87.92,
+     "macro_f1": 82.609
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 87.885,
+     "macro_f1": 82.734
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 88.42,
+     "macro_f1": 83.549
+    }
+   ]
+  },
+  {
+   "condition": "trunc_for_loss:0.01",
+   "flows_changed_share": 0.2065,
+   "check": {
+    "mean_removed_per_flow": 0.2328,
+    "flows_with_removal_share": 0.2065
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 88.426,
+     "macro_f1": 84.167
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 88.455,
+     "macro_f1": 83.777
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.692,
+     "macro_f1": 83.843
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 88.24,
+     "macro_f1": 83.278
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 88.209,
+     "macro_f1": 83.685
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 88.783,
+     "macro_f1": 84.274
+    }
+   ]
+  },
+  {
+   "condition": "loss:0.02",
+   "flows_changed_share": 0.3639,
+   "check": {
+    "mean_removed_per_flow": 0.4593,
+    "flows_with_removal_share": 0.3639
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 87.791,
+     "macro_f1": 82.932
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 87.774,
+     "macro_f1": 82.629
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.057,
+     "macro_f1": 82.476
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 87.535,
+     "macro_f1": 82.118
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 87.449,
+     "macro_f1": 82.059
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 88.001,
+     "macro_f1": 82.811
+    }
+   ]
+  },
+  {
+   "condition": "trunc_for_loss:0.02",
+   "flows_changed_share": 0.3639,
+   "check": {
+    "mean_removed_per_flow": 0.4593,
+    "flows_with_removal_share": 0.3639
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 88.353,
+     "macro_f1": 83.924
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 88.371,
+     "macro_f1": 83.592
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.607,
+     "macro_f1": 83.55
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 88.177,
+     "macro_f1": 83.094
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 88.147,
+     "macro_f1": 83.49
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 88.706,
+     "macro_f1": 84.031
+    }
+   ]
+  },
+  {
+   "condition": "loss:0.05",
+   "flows_changed_share": 0.6718,
+   "check": {
+    "mean_removed_per_flow": 1.1564,
+    "flows_with_removal_share": 0.6718
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 86.597,
+     "macro_f1": 80.598
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 86.545,
+     "macro_f1": 80.249
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 86.814,
+     "macro_f1": 80.195
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 86.094,
+     "macro_f1": 79.142
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 86.199,
+     "macro_f1": 79.479
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 86.612,
+     "macro_f1": 79.863
+    }
+   ]
+  },
+  {
+   "condition": "trunc_for_loss:0.05",
+   "flows_changed_share": 0.6718,
+   "check": {
+    "mean_removed_per_flow": 1.1564,
+    "flows_with_removal_share": 0.6718
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 88.016,
+     "macro_f1": 83.126
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 88.022,
+     "macro_f1": 82.692
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 88.269,
+     "macro_f1": 82.79
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 87.866,
+     "macro_f1": 82.36
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 87.827,
+     "macro_f1": 82.477
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 88.398,
+     "macro_f1": 83.235
+    }
+   ]
+  },
+  {
+   "condition": "loss:0.1",
+   "flows_changed_share": 0.8785,
+   "check": {
+    "mean_removed_per_flow": 2.3095,
+    "flows_with_removal_share": 0.8785
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 84.388,
+     "macro_f1": 76.969
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 84.321,
+     "macro_f1": 75.952
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 84.548,
+     "macro_f1": 76.113
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 83.583,
+     "macro_f1": 74.754
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 83.78,
+     "macro_f1": 75.178
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 83.942,
+     "macro_f1": 74.985
+    }
+   ]
+  },
+  {
+   "condition": "trunc_for_loss:0.1",
+   "flows_changed_share": 0.8785,
+   "check": {
+    "mean_removed_per_flow": 2.3095,
+    "flows_with_removal_share": 0.8785
+   },
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 87.059,
+     "macro_f1": 81.194
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 87.012,
+     "macro_f1": 80.668
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 87.339,
+     "macro_f1": 80.605
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 87.0,
+     "macro_f1": 80.526
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 86.986,
+     "macro_f1": 80.897
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 87.424,
+     "macro_f1": 81.076
+    }
+   ]
+  },
+  {
+   "condition": "permute_ipt",
+   "flows_changed_share": 0.9893,
+   "check": {},
+   "per_checkpoint": [
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10.pt",
+     "top1": 85.271,
+     "macro_f1": 77.047
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s43.pt",
+     "top1": 85.073,
+     "macro_f1": 75.88
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_aug_reorder10_s44.pt",
+     "top1": 85.764,
+     "macro_f1": 77.305
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb.pt",
+     "top1": 82.48,
+     "macro_f1": 70.523
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s43.pt",
+     "top1": 82.581,
+     "macro_f1": 71.272
+    },
+    {
+     "checkpoint": "cesnet_p2s_transformer_k30_nofs_demb_s44.pt",
+     "top1": 82.705,
+     "macro_f1": 70.59
+    }
+   ]
+  }
+ ]
+}

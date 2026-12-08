@@ -1,0 +1,48 @@
+# Shared settings for the real CESNET-QUIC22 XS experiment grid (scripts/run_grid.py).
+# Train on W-2022-44 (80/20 stratified train/val split), test on later weeks.
+# Per-cell values (model, max_packets, use_flow_stats) are set by CLI flags.
+
+# Dataset settings
+dataset: cesnet
+size: XS
+data_root: data/cesnet-quic22
+train_period_name: W-2022-44
+test_period_name: W-2022-45
+val_period_name: ""
+train_val_split_fraction: 0.2
+use_packet_histograms: false
+use_cesnet_scalers: false
+# Random-order HDF5 reads scale with workers (~11k flows/s per worker).
+train_workers: 8
+val_workers: 4
+test_workers: 4
+train_size: "all"
+test_known_size: "all"
+
+# Model settings (identical defaults to configs/default.yaml)
+model: p2s_transformer
+max_packets: 30
+use_flow_stats: true
+d_model: 128
+n_heads: 4
+n_layers: 3
+dropout: 0.1
+channels:
+  - 64
+  - 128
+  - 128
+
+# Training settings: one budget for every cell and both models
+epochs: 30
+patience: 5
+batch_size: 1024
+test_batch_size: 4096
+lr: 0.002
+min_lr: 0.00001
+weight_decay: 0.01
+grad_clip: 1.0
+label_smoothing: 0.05
+amp: true
+device: auto
+seed: 42
+max_steps_per_epoch: 0

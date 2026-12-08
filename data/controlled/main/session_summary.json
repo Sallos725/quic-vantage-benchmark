@@ -1,0 +1,169 @@
+{
+  "total_sessions": 2600,
+  "failed_sessions": [
+    "r35/038_BW1_spotify"
+  ],
+  "logged_out_sessions": [],
+  "visit_timeout_sessions": [
+    "r29/061_JIT5_google-docs"
+  ],
+  "spotify_playback": {
+    "JIT20": {
+      "before": {
+        "sessions": 31,
+        "played": 31,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 9,
+        "failed": 0
+      }
+    },
+    "RTT100": {
+      "before": {
+        "sessions": 31,
+        "played": 31,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 9,
+        "failed": 0
+      }
+    },
+    "RTT200": {
+      "before": {
+        "sessions": 31,
+        "played": 31,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 9,
+        "failed": 0
+      }
+    },
+    "BW20": {
+      "before": {
+        "sessions": 31,
+        "played": 31,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 9,
+        "failed": 0
+      }
+    },
+    "RTT50": {
+      "before": {
+        "sessions": 31,
+        "played": 31,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 9,
+        "failed": 0
+      }
+    },
+    "RTT20": {
+      "before": {
+        "sessions": 31,
+        "played": 31,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 9,
+        "failed": 0
+      }
+    },
+    "BW5": {
+      "before": {
+        "sessions": 31,
+        "played": 31,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 9,
+        "failed": 0
+      }
+    },
+    "LOSS5": {
+      "before": {
+        "sessions": 31,
+        "played": 30,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 9,
+        "failed": 0
+      }
+    },
+    "JIT5": {
+      "before": {
+        "sessions": 31,
+        "played": 31,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 9,
+        "failed": 0
+      }
+    },
+    "BASE-test": {
+      "before": {
+        "sessions": 31,
+        "played": 31,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 9,
+        "failed": 0
+      }
+    },
+    "BW1": {
+      "before": {
+        "sessions": 31,
+        "played": 5,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 0,
+        "failed": 1
+      }
+    },
+    "LOSS1": {
+      "before": {
+        "sessions": 31,
+        "played": 31,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 9,
+        "failed": 0
+      }
+    },
+    "BASE-train": {
+      "before": {
+        "sessions": 31,
+        "played": 31,
+        "failed": 0
+      },
+      "after": {
+        "sessions": 9,
+        "played": 9,
+        "failed": 0
+      }
+    }
+  },
+  "note": "Compact session status summary extracted from the 2,600 live captures (raw PCAPs and NetLogs excluded for privacy)."
+}

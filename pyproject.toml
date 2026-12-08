@@ -1,0 +1,41 @@
+[project]
+name = "quic-p2s"
+version = "0.1.0"
+description = "Dual-vantage testbed, labeled flow features, and analysis code for 'Where You Tap Matters for Encrypted QUIC Traffic Classification'"
+requires-python = ">=3.11,<3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "torch",
+    "numpy",
+    "scikit-learn",
+    "pyyaml",
+    "tqdm",
+    "pandas",
+    "matplotlib",
+    "cesnet-datazoo>=0.2.0",
+    "cesnet-models>=0.4.1",
+    "lightgbm>=4.7.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/quic_p2s"]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu126", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true

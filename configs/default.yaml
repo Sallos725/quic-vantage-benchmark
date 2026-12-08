@@ -1,0 +1,53 @@
+# Default configuration for quic-p2s training and evaluation.
+# CLI flags in scripts/train.py override any value defined here.
+
+# Dataset settings
+dataset: synthetic
+size: XS
+data_root: data/cesnet-quic22
+train_period_name: W-2022-44
+test_period_name: W-2022-45
+val_period_name: ""
+train_val_split_fraction: 0.2
+use_packet_histograms: false
+use_cesnet_scalers: false
+train_workers: 4
+val_workers: 1
+test_workers: 1
+train_size: "all"
+test_known_size: "all"
+
+# Synthetic dataset settings (used when dataset == synthetic)
+synthetic_train_samples: 12288
+synthetic_val_samples: 2048
+synthetic_test_samples: 2048
+num_classes: 102
+num_flow_stats: 11
+
+# Model settings
+model: p2s_transformer
+max_packets: 30
+use_flow_stats: true
+d_model: 128
+n_heads: 4
+n_layers: 3
+dropout: 0.1
+channels:
+  - 64
+  - 128
+  - 128
+
+# Training settings
+epochs: 5
+batch_size: 256
+test_batch_size: 512
+lr: 0.002
+min_lr: 0.00001
+weight_decay: 0.01
+grad_clip: 1.0
+label_smoothing: 0.05
+amp: true
+device: auto
+seed: 42
+patience: 0
+max_steps_per_epoch: 0

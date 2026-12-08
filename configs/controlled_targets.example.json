@@ -1,0 +1,19 @@
+{
+  "youtube": [
+    "https://www.youtube.com/watch?v=<PUBLIC_VIDEO_ID_1>",
+    "https://www.youtube.com/watch?v=<PUBLIC_VIDEO_ID_2>"
+  ],
+  "google-drive": [
+    "https://drive.google.com/drive/my-drive",
+    "https://drive.google.com/file/d/<TEST_FILE_ID>/view"
+  ],
+  "google-docs": [
+    "https://docs.google.com/document/d/<TEST_DOC_ID>/edit"
+  ],
+  "spotify": [
+    "https://open.spotify.com/playlist/<PUBLIC_PLAYLIST_ID>"
+  ],
+  "discord": [
+    "https://discord.com/channels/<TEST_SERVER_ID>/<TEST_CHANNEL_ID>"
+  ]
+}

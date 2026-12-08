@@ -1,0 +1,44 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+*.so
+*.egg-info/
+*.egg
+/build/
+/dist/
+
+# Raw captures, browser profiles, NetLogs, and large datasets/checkpoints (never commit)
+*.pcap
+*.pcapng
+netlog.json
+data/cesnet-quic22/
+data/cesnet-quicext-25/
+data/controlled/*/r[0-9][0-9]/
+/checkpoints/
+/figures/
+/runs/
+/outputs/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+
+# Tool caches & OS files
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.env
+.env.*
+*.log

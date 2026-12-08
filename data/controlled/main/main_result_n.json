@@ -1,0 +1,3172 @@
+{
+ "side": "n",
+ "apps": [
+  "youtube",
+  "google-drive",
+  "google-docs",
+  "spotify",
+  "discord"
+ ],
+ "delta": 0.02,
+ "failed_sessions": [
+  "r35/038_BW1_spotify"
+ ],
+ "logged_out_sessions": [],
+ "counts": {
+  "BASE-train": {
+   "flows": 579,
+   "dropped_under_30": 238,
+   "dropped_share": 0.2913096695226438,
+   "per_app": {
+    "youtube": 195,
+    "google-drive": 40,
+    "google-docs": 39,
+    "spotify": 147,
+    "discord": 158
+   }
+  },
+  "BASE-test": {
+   "flows": 591,
+   "dropped_under_30": 222,
+   "dropped_share": 0.2730627306273063,
+   "per_app": {
+    "youtube": 203,
+    "google-drive": 40,
+    "google-docs": 40,
+    "spotify": 152,
+    "discord": 156
+   }
+  },
+  "RTT20": {
+   "flows": 578,
+   "dropped_under_30": 250,
+   "dropped_share": 0.30193236714975846,
+   "per_app": {
+    "youtube": 198,
+    "google-drive": 40,
+    "google-docs": 40,
+    "spotify": 153,
+    "discord": 147
+   }
+  },
+  "RTT50": {
+   "flows": 587,
+   "dropped_under_30": 235,
+   "dropped_share": 0.28588807785888076,
+   "per_app": {
+    "youtube": 199,
+    "google-drive": 40,
+    "google-docs": 40,
+    "spotify": 149,
+    "discord": 159
+   }
+  },
+  "RTT100": {
+   "flows": 577,
+   "dropped_under_30": 223,
+   "dropped_share": 0.27875,
+   "per_app": {
+    "youtube": 193,
+    "google-drive": 40,
+    "google-docs": 40,
+    "spotify": 148,
+    "discord": 156
+   }
+  },
+  "RTT200": {
+   "flows": 572,
+   "dropped_under_30": 228,
+   "dropped_share": 0.285,
+   "per_app": {
+    "youtube": 204,
+    "google-drive": 40,
+    "google-docs": 40,
+    "spotify": 144,
+    "discord": 144
+   }
+  },
+  "BW20": {
+   "flows": 596,
+   "dropped_under_30": 227,
+   "dropped_share": 0.275820170109356,
+   "per_app": {
+    "youtube": 203,
+    "google-drive": 40,
+    "google-docs": 40,
+    "spotify": 153,
+    "discord": 160
+   }
+  },
+  "BW5": {
+   "flows": 640,
+   "dropped_under_30": 205,
+   "dropped_share": 0.24260355029585798,
+   "per_app": {
+    "youtube": 225,
+    "google-drive": 39,
+    "google-docs": 40,
+    "spotify": 153,
+    "discord": 183
+   }
+  },
+  "BW1": {
+   "flows": 559,
+   "dropped_under_30": 134,
+   "dropped_share": 0.19336219336219337,
+   "per_app": {
+    "youtube": 197,
+    "google-drive": 39,
+    "google-docs": 40,
+    "spotify": 177,
+    "discord": 106
+   }
+  },
+  "LOSS1": {
+   "flows": 577,
+   "dropped_under_30": 222,
+   "dropped_share": 0.27784730913642053,
+   "per_app": {
+    "youtube": 201,
+    "google-drive": 40,
+    "google-docs": 40,
+    "spotify": 137,
+    "discord": 159
+   }
+  },
+  "LOSS5": {
+   "flows": 595,
+   "dropped_under_30": 203,
+   "dropped_share": 0.2543859649122807,
+   "per_app": {
+    "youtube": 221,
+    "google-drive": 40,
+    "google-docs": 40,
+    "spotify": 131,
+    "discord": 163
+   }
+  },
+  "JIT5": {
+   "flows": 578,
+   "dropped_under_30": 230,
+   "dropped_share": 0.28465346534653463,
+   "per_app": {
+    "youtube": 205,
+    "google-drive": 40,
+    "google-docs": 40,
+    "spotify": 146,
+    "discord": 147
+   }
+  },
+  "JIT20": {
+   "flows": 585,
+   "dropped_under_30": 225,
+   "dropped_share": 0.2777777777777778,
+   "per_app": {
+    "youtube": 201,
+    "google-drive": 40,
+    "google-docs": 40,
+    "spotify": 149,
+    "discord": 155
+   }
+  }
+ },
+ "manipulation": {
+  "RTT20": "",
+  "RTT50": "",
+  "RTT100": "",
+  "RTT200": "",
+  "BW20": "",
+  "BW5": "",
+  "BW1": "",
+  "LOSS1": "",
+  "LOSS5": "",
+  "JIT5": "",
+  "JIT20": ""
+ },
+ "spotify_playback": {
+  "JIT20": {
+   "before": {
+    "sessions": 31,
+    "played": 31,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 9,
+    "failed": 0
+   }
+  },
+  "RTT100": {
+   "before": {
+    "sessions": 31,
+    "played": 31,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 9,
+    "failed": 0
+   }
+  },
+  "RTT200": {
+   "before": {
+    "sessions": 31,
+    "played": 31,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 9,
+    "failed": 0
+   }
+  },
+  "BW20": {
+   "before": {
+    "sessions": 31,
+    "played": 31,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 9,
+    "failed": 0
+   }
+  },
+  "RTT50": {
+   "before": {
+    "sessions": 31,
+    "played": 31,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 9,
+    "failed": 0
+   }
+  },
+  "RTT20": {
+   "before": {
+    "sessions": 31,
+    "played": 31,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 9,
+    "failed": 0
+   }
+  },
+  "BW5": {
+   "before": {
+    "sessions": 31,
+    "played": 31,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 9,
+    "failed": 0
+   }
+  },
+  "LOSS5": {
+   "before": {
+    "sessions": 31,
+    "played": 30,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 9,
+    "failed": 0
+   }
+  },
+  "JIT5": {
+   "before": {
+    "sessions": 31,
+    "played": 31,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 9,
+    "failed": 0
+   }
+  },
+  "BASE-test": {
+   "before": {
+    "sessions": 31,
+    "played": 31,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 9,
+    "failed": 0
+   }
+  },
+  "BW1": {
+   "before": {
+    "sessions": 31,
+    "played": 5,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 0,
+    "failed": 1
+   }
+  },
+  "LOSS1": {
+   "before": {
+    "sessions": 31,
+    "played": 31,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 9,
+    "failed": 0
+   }
+  },
+  "BASE-train": {
+   "before": {
+    "sessions": 31,
+    "played": 31,
+    "failed": 0
+   },
+   "after": {
+    "sessions": 9,
+    "played": 9,
+    "failed": 0
+   }
+  }
+ },
+ "classifiers": {
+  "main: frozen embedding + LR": {
+   "chosen": {
+    "C": 1.0,
+    "class_weight": null
+   },
+   "groups": {
+    "BASE-test": {
+     "flows": 591,
+     "macro_f1": 1.0,
+     "accuracy": 1.0,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 1.0,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       203,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       152,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       156
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 1.0
+     }
+    },
+    "RTT20": {
+     "flows": 578,
+     "macro_f1": 0.9976791854006877,
+     "accuracy": 0.9965397923875432,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.9869281045751634,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       198,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       2,
+       0,
+       0,
+       151,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       147
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9841269841269841,
+      "after": 1.0
+     },
+     "diff": -0.0023208145993123264,
+     "ci95": [
+      -0.0057139298328435315,
+      0.0
+     ],
+     "decision": "not confirmed"
+    },
+    "RTT50": {
+     "flows": 587,
+     "macro_f1": 0.9976486486486487,
+     "accuracy": 0.9965928449744463,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.9865771812080537,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       199,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       2,
+       0,
+       0,
+       147,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       159
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9917355371900827,
+      "after": 0.9642857142857143
+     },
+     "diff": -0.0023513513513513384,
+     "ci95": [
+      -0.005894358861440074,
+      0.0
+     ],
+     "decision": "not confirmed"
+    },
+    "RTT100": {
+     "flows": 577,
+     "macro_f1": 1.0,
+     "accuracy": 1.0,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 1.0,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       193,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       148,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       156
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 1.0
+     },
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "decision": "not confirmed"
+    },
+    "RTT200": {
+     "flows": 572,
+     "macro_f1": 0.9617047922032016,
+     "accuracy": 0.9790209790209791,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 0.725,
+      "spotify": 0.9930555555555556,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       204,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       11,
+       0,
+       29,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       143,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       144
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9914529914529915,
+      "after": 1.0
+     },
+     "diff": -0.0382952077967984,
+     "ci95": [
+      -0.06317403431741273,
+      -0.019100831600831425
+     ],
+     "decision": "lower"
+    },
+    "BW20": {
+     "flows": 596,
+     "macro_f1": 0.9988528618036815,
+     "accuracy": 0.9983221476510067,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.9934640522875817,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       203,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       152,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       160
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.992,
+      "after": 1.0
+     },
+     "diff": -0.001147138196318509,
+     "ci95": [
+      -0.003495825531970381,
+      0.0
+     ],
+     "decision": "not confirmed"
+    },
+    "BW5": {
+     "flows": 640,
+     "macro_f1": 0.9989008033150377,
+     "accuracy": 0.9984375,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.9934640522875817,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       225,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       39,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       152,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       183
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9920634920634921,
+      "after": 1.0
+     },
+     "diff": -0.001099196684962278,
+     "ci95": [
+      -0.0033746432350263366,
+      0.0
+     ],
+     "decision": "not confirmed"
+    },
+    "BW1": {
+     "flows": 559,
+     "macro_f1": 0.9933045845809924,
+     "accuracy": 0.9928443649373881,
+     "recall": {
+      "youtube": 0.9949238578680203,
+      "google-drive": 0.9743589743589743,
+      "google-docs": 1.0,
+      "spotify": 0.9943502824858758,
+      "discord": 0.9905660377358491
+     },
+     "confusion": [
+      [
+       196,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       38,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       176,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       105
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9929577464788732,
+      "after": 1.0
+     },
+     "diff": -0.006695415419007644,
+     "ci95": [
+      -0.015551288894968884,
+      -0.0010644291048861776
+     ],
+     "decision": "not confirmed"
+    },
+    "LOSS1": {
+     "flows": 577,
+     "macro_f1": 0.9877057032884183,
+     "accuracy": 0.9930675909878682,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 0.975,
+      "google-docs": 0.925,
+      "spotify": 1.0,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       201,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       39,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       0,
+       37,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       137,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       159
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 1.0
+     },
+     "diff": -0.012294296711581665,
+     "ci95": [
+      -0.025709727761401124,
+      -0.003018263574486424
+     ],
+     "decision": "not confirmed"
+    },
+    "LOSS5": {
+     "flows": 595,
+     "macro_f1": 0.9575378100423471,
+     "accuracy": 0.9764705882352941,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 0.875,
+      "google-docs": 0.8,
+      "spotify": 0.9923664122137404,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       221,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       5,
+       35,
+       0,
+       0,
+       0
+      ],
+      [
+       8,
+       0,
+       32,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       130,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       163
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9903846153846154,
+      "after": 1.0
+     },
+     "diff": -0.04246218995765294,
+     "ci95": [
+      -0.06643699199390769,
+      -0.0229316859362992
+     ],
+     "decision": "lower"
+    },
+    "JIT5": {
+     "flows": 578,
+     "macro_f1": 1.0,
+     "accuracy": 1.0,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 1.0,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       205,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       146,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       147
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 1.0
+     },
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "decision": "not confirmed"
+    },
+    "JIT20": {
+     "flows": 585,
+     "macro_f1": 1.0,
+     "accuracy": 1.0,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 1.0,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       201,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       149,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       155
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 1.0
+     },
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "decision": "not confirmed"
+    }
+   }
+  },
+  "control a: raw PPI + LR": {
+   "chosen": {
+    "C": 1.0,
+    "class_weight": null
+   },
+   "groups": {
+    "BASE-test": {
+     "flows": 591,
+     "macro_f1": 1.0,
+     "accuracy": 1.0,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 1.0,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       203,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       152,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       156
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 1.0
+     }
+    },
+    "RTT20": {
+     "flows": 578,
+     "macro_f1": 0.9710822692379704,
+     "accuracy": 0.9567474048442907,
+     "recall": {
+      "youtube": 0.8888888888888888,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.9869281045751634,
+      "discord": 0.9931972789115646
+     },
+     "confusion": [
+      [
+       176,
+       0,
+       0,
+       22,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       151,
+       1
+      ],
+      [
+       0,
+       0,
+       0,
+       1,
+       146
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9841269841269841,
+      "after": 1.0
+     },
+     "diff": -0.028917730762029636,
+     "ci95": [
+      -0.03812307299625549,
+      -0.020002901206520204
+     ],
+     "decision": "lower"
+    },
+    "RTT50": {
+     "flows": 587,
+     "macro_f1": 0.9253845753148615,
+     "accuracy": 0.8909710391822828,
+     "recall": {
+      "youtube": 0.8040201005025126,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.9932885906040269,
+      "discord": 0.8490566037735849
+     },
+     "confusion": [
+      [
+       160,
+       0,
+       0,
+       35,
+       4
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       148,
+       0
+      ],
+      [
+       13,
+       0,
+       0,
+       11,
+       135
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 0.9642857142857143
+     },
+     "diff": -0.07461542468513849,
+     "ci95": [
+      -0.08739188795892866,
+      -0.06253887357812343
+     ],
+     "decision": "lower"
+    },
+    "RTT100": {
+     "flows": 577,
+     "macro_f1": 0.882108252388045,
+     "accuracy": 0.8266897746967071,
+     "recall": {
+      "youtube": 0.6839378238341969,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 1.0,
+      "discord": 0.75
+     },
+     "confusion": [
+      [
+       132,
+       0,
+       0,
+       59,
+       2
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       148,
+       0
+      ],
+      [
+       8,
+       0,
+       0,
+       31,
+       117
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 1.0
+     },
+     "diff": -0.11789174761195498,
+     "ci95": [
+      -0.13309505083466208,
+      -0.10392602242277837
+     ],
+     "decision": "lower"
+    },
+    "RTT200": {
+     "flows": 572,
+     "macro_f1": 0.40567396893341456,
+     "accuracy": 0.6153846153846154,
+     "recall": {
+      "youtube": 0.6323529411764706,
+      "google-drive": 0.0,
+      "google-docs": 0.0,
+      "spotify": 0.9861111111111112,
+      "discord": 0.5625
+     },
+     "confusion": [
+      [
+       129,
+       0,
+       0,
+       71,
+       4
+      ],
+      [
+       0,
+       0,
+       0,
+       40,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       40,
+       0
+      ],
+      [
+       2,
+       0,
+       0,
+       142,
+       0
+      ],
+      [
+       17,
+       0,
+       0,
+       46,
+       81
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9829059829059829,
+      "after": 1.0
+     },
+     "diff": -0.5943260310665854,
+     "ci95": [
+      -0.6165836980267351,
+      -0.5735991383672339
+     ],
+     "decision": "lower"
+    },
+    "BW20": {
+     "flows": 596,
+     "macro_f1": 0.9680037190092667,
+     "accuracy": 0.9530201342281879,
+     "recall": {
+      "youtube": 0.8669950738916257,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.9934640522875817,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       176,
+       0,
+       0,
+       22,
+       5
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       152,
+       1
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       160
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 0.9642857142857143
+     },
+     "diff": -0.03199628099073326,
+     "ci95": [
+      -0.040520860880390475,
+      -0.023246974431084144
+     ],
+     "decision": "lower"
+    },
+    "BW5": {
+     "flows": 640,
+     "macro_f1": 0.6584275175937104,
+     "accuracy": 0.6203125,
+     "recall": {
+      "youtube": 0.5288888888888889,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.5359477124183006,
+      "discord": 0.639344262295082
+     },
+     "confusion": [
+      [
+       119,
+       2,
+       0,
+       103,
+       1
+      ],
+      [
+       0,
+       39,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       13,
+       55,
+       2,
+       82,
+       1
+      ],
+      [
+       14,
+       35,
+       2,
+       15,
+       117
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.5476190476190477,
+      "after": 0.48148148148148145
+     },
+     "diff": -0.34157248240628957,
+     "ci95": [
+      -0.36053699308631787,
+      -0.32174280743311223
+     ],
+     "decision": "lower"
+    },
+    "BW1": {
+     "flows": 559,
+     "macro_f1": 0.3890725527284491,
+     "accuracy": 0.47048300536672627,
+     "recall": {
+      "youtube": 0.5329949238578681,
+      "google-drive": 0.10256410256410256,
+      "google-docs": 0.125,
+      "spotify": 0.6101694915254238,
+      "discord": 0.3867924528301887
+     },
+     "confusion": [
+      [
+       105,
+       5,
+       0,
+       87,
+       0
+      ],
+      [
+       8,
+       4,
+       0,
+       27,
+       0
+      ],
+      [
+       2,
+       7,
+       5,
+       26,
+       0
+      ],
+      [
+       15,
+       48,
+       1,
+       108,
+       5
+      ],
+      [
+       1,
+       59,
+       1,
+       4,
+       41
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.6197183098591549,
+      "after": 0.5714285714285714
+     },
+     "diff": -0.6109274472715509,
+     "ci95": [
+      -0.6487069549303431,
+      -0.5736283607847441
+     ],
+     "decision": "lower"
+    },
+    "LOSS1": {
+     "flows": 577,
+     "macro_f1": 0.9039351281387482,
+     "accuracy": 0.9410745233968805,
+     "recall": {
+      "youtube": 0.9651741293532339,
+      "google-drive": 0.75,
+      "google-docs": 0.825,
+      "spotify": 0.9781021897810219,
+      "discord": 0.9559748427672956
+     },
+     "confusion": [
+      [
+       194,
+       3,
+       0,
+       4,
+       0
+      ],
+      [
+       8,
+       30,
+       1,
+       1,
+       0
+      ],
+      [
+       6,
+       1,
+       33,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       134,
+       1
+      ],
+      [
+       0,
+       5,
+       0,
+       2,
+       152
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9724770642201835,
+      "after": 1.0
+     },
+     "diff": -0.09606487186125179,
+     "ci95": [
+      -0.1318982278971544,
+      -0.06474103835900921
+     ],
+     "decision": "lower"
+    },
+    "LOSS5": {
+     "flows": 595,
+     "macro_f1": 0.7479853374389844,
+     "accuracy": 0.8151260504201681,
+     "recall": {
+      "youtube": 0.8461538461538461,
+      "google-drive": 0.6,
+      "google-docs": 0.575,
+      "spotify": 0.8854961832061069,
+      "discord": 0.8282208588957055
+     },
+     "confusion": [
+      [
+       187,
+       25,
+       0,
+       8,
+       1
+      ],
+      [
+       11,
+       24,
+       1,
+       3,
+       1
+      ],
+      [
+       10,
+       5,
+       23,
+       2,
+       0
+      ],
+      [
+       2,
+       12,
+       0,
+       116,
+       1
+      ],
+      [
+       8,
+       16,
+       0,
+       4,
+       135
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.8653846153846154,
+      "after": 0.9629629629629629
+     },
+     "diff": -0.25201466256101557,
+     "ci95": [
+      -0.2916795733338638,
+      -0.2150750890397493
+     ],
+     "decision": "lower"
+    },
+    "JIT5": {
+     "flows": 578,
+     "macro_f1": 0.7450710224147061,
+     "accuracy": 0.7647058823529411,
+     "recall": {
+      "youtube": 0.7365853658536585,
+      "google-drive": 0.875,
+      "google-docs": 0.75,
+      "spotify": 0.7534246575342466,
+      "discord": 0.7891156462585034
+     },
+     "confusion": [
+      [
+       151,
+       35,
+       2,
+       16,
+       1
+      ],
+      [
+       2,
+       35,
+       0,
+       3,
+       0
+      ],
+      [
+       0,
+       7,
+       30,
+       3,
+       0
+      ],
+      [
+       0,
+       36,
+       0,
+       110,
+       0
+      ],
+      [
+       0,
+       28,
+       0,
+       3,
+       116
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.7394957983193278,
+      "after": 0.8148148148148148
+     },
+     "diff": -0.25492897758529387,
+     "ci95": [
+      -0.28884934656391553,
+      -0.22189172077414535
+     ],
+     "decision": "lower"
+    },
+    "JIT20": {
+     "flows": 585,
+     "macro_f1": 0.6657316422724676,
+     "accuracy": 0.676923076923077,
+     "recall": {
+      "youtube": 0.6119402985074627,
+      "google-drive": 0.95,
+      "google-docs": 0.575,
+      "spotify": 0.7785234899328859,
+      "discord": 0.6193548387096774
+     },
+     "confusion": [
+      [
+       123,
+       32,
+       0,
+       41,
+       5
+      ],
+      [
+       1,
+       38,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       11,
+       23,
+       6,
+       0
+      ],
+      [
+       4,
+       29,
+       0,
+       116,
+       0
+      ],
+      [
+       6,
+       26,
+       0,
+       27,
+       96
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.7583333333333333,
+      "after": 0.8620689655172413
+     },
+     "diff": -0.3342683577275324,
+     "ci95": [
+      -0.3769494050133813,
+      -0.29387212181413874
+     ],
+     "decision": "lower"
+    }
+   }
+  },
+  "control b: raw PPI + HistGradientBoosting": {
+   "chosen": null,
+   "groups": {
+    "BASE-test": {
+     "flows": 591,
+     "macro_f1": 0.9988485335019988,
+     "accuracy": 0.9983079526226735,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.993421052631579,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       203,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       151,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       156
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.992,
+      "after": 1.0
+     }
+    },
+    "RTT20": {
+     "flows": 578,
+     "macro_f1": 1.0,
+     "accuracy": 1.0,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 1.0,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       198,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       153,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       147
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 1.0
+     },
+     "diff": 0.0011514664980012412,
+     "ci95": [
+      0.0,
+      0.004305851425342983
+     ],
+     "decision": "not confirmed"
+    },
+    "RTT50": {
+     "flows": 587,
+     "macro_f1": 0.9929201139292012,
+     "accuracy": 0.989778534923339,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.959731543624161,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       199,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       6,
+       0,
+       0,
+       143,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       159
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9917355371900827,
+      "after": 0.8214285714285714
+     },
+     "diff": -0.00592841957279755,
+     "ci95": [
+      -0.013367870135926668,
+      1.0760368881143191e-07
+     ],
+     "decision": "not confirmed"
+    },
+    "RTT100": {
+     "flows": 577,
+     "macro_f1": 0.8883217509385734,
+     "accuracy": 0.8578856152512998,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.44594594594594594,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       193,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       82,
+       0,
+       0,
+       66,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       156
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.48760330578512395,
+      "after": 0.25925925925925924
+     },
+     "diff": -0.11052678256342541,
+     "ci95": [
+      -0.12907589181935342,
+      -0.09304125098266679
+     ],
+     "decision": "lower"
+    },
+    "RTT200": {
+     "flows": 572,
+     "macro_f1": 0.5093613707165109,
+     "accuracy": 0.7709790209790209,
+     "recall": {
+      "youtube": 0.9901960784313726,
+      "google-drive": 0.0,
+      "google-docs": 0.0,
+      "spotify": 0.6597222222222222,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       202,
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       40,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       40,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       49,
+       0,
+       0,
+       95,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       144
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.6752136752136753,
+      "after": 0.5925925925925926
+     },
+     "diff": -0.4894871627854879,
+     "ci95": [
+      -0.5048861672059559,
+      -0.4751480980332003
+     ],
+     "decision": "lower"
+    },
+    "BW20": {
+     "flows": 596,
+     "macro_f1": 0.9930873786407766,
+     "accuracy": 0.9899328859060402,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.9607843137254902,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       203,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       6,
+       0,
+       0,
+       147,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       160
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.968,
+      "after": 0.9285714285714286
+     },
+     "diff": -0.005761154861222195,
+     "ci95": [
+      -0.011572209005444496,
+      -3.410033981718226e-05
+     ],
+     "decision": "not confirmed"
+    },
+    "BW5": {
+     "flows": 640,
+     "macro_f1": 0.9387524517914644,
+     "accuracy": 0.928125,
+     "recall": {
+      "youtube": 0.9688888888888889,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.7450980392156863,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       218,
+       0,
+       5,
+       1,
+       1
+      ],
+      [
+       0,
+       39,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       39,
+       0,
+       0,
+       114,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       183
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.753968253968254,
+      "after": 0.7037037037037037
+     },
+     "diff": -0.06009608171053438,
+     "ci95": [
+      -0.07538965367319873,
+      -0.04579172636664032
+     ],
+     "decision": "lower"
+    },
+    "BW1": {
+     "flows": 559,
+     "macro_f1": 0.5649287560780452,
+     "accuracy": 0.7513416815742398,
+     "recall": {
+      "youtube": 0.8629441624365483,
+      "google-drive": 0.07692307692307693,
+      "google-docs": 0.1,
+      "spotify": 0.7796610169491526,
+      "discord": 0.9905660377358491
+     },
+     "confusion": [
+      [
+       170,
+       12,
+       10,
+       5,
+       0
+      ],
+      [
+       36,
+       3,
+       0,
+       0,
+       0
+      ],
+      [
+       34,
+       2,
+       4,
+       0,
+       0
+      ],
+      [
+       38,
+       0,
+       1,
+       138,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       105
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.7464788732394366,
+      "after": 0.9142857142857143
+     },
+     "diff": -0.4339197774239536,
+     "ci95": [
+      -0.4708868408303446,
+      -0.3935936132988776
+     ],
+     "decision": "lower"
+    },
+    "LOSS1": {
+     "flows": 577,
+     "macro_f1": 0.9348623837206883,
+     "accuracy": 0.9601386481802426,
+     "recall": {
+      "youtube": 0.9751243781094527,
+      "google-drive": 0.75,
+      "google-docs": 0.825,
+      "spotify": 0.9927007299270073,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       196,
+       0,
+       1,
+       4,
+       0
+      ],
+      [
+       10,
+       30,
+       0,
+       0,
+       0
+      ],
+      [
+       6,
+       0,
+       33,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       136,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       159
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 0.9642857142857143
+     },
+     "diff": -0.06398614978131045,
+     "ci95": [
+      -0.0951600686307235,
+      -0.03859153362287429
+     ],
+     "decision": "lower"
+    },
+    "LOSS5": {
+     "flows": 595,
+     "macro_f1": 0.8546161080533115,
+     "accuracy": 0.9176470588235294,
+     "recall": {
+      "youtube": 0.9457013574660633,
+      "google-drive": 0.575,
+      "google-docs": 0.575,
+      "spotify": 0.9770992366412213,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       209,
+       0,
+       2,
+       9,
+       1
+      ],
+      [
+       14,
+       23,
+       1,
+       2,
+       0
+      ],
+      [
+       17,
+       0,
+       23,
+       0,
+       0
+      ],
+      [
+       3,
+       0,
+       0,
+       128,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       163
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9711538461538461,
+      "after": 1.0
+     },
+     "diff": -0.1442324254486873,
+     "ci95": [
+      -0.1848952429384691,
+      -0.1103041478504304
+     ],
+     "decision": "lower"
+    },
+    "JIT5": {
+     "flows": 578,
+     "macro_f1": 0.9220835789102033,
+     "accuracy": 0.9446366782006921,
+     "recall": {
+      "youtube": 0.9951219512195122,
+      "google-drive": 0.775,
+      "google-docs": 0.75,
+      "spotify": 0.9246575342465754,
+      "discord": 0.9931972789115646
+     },
+     "confusion": [
+      [
+       204,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       9,
+       31,
+       0,
+       0,
+       0
+      ],
+      [
+       10,
+       0,
+       30,
+       0,
+       0
+      ],
+      [
+       11,
+       0,
+       0,
+       135,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1,
+       146
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9159663865546218,
+      "after": 0.9629629629629629
+     },
+     "diff": -0.07676495459179544,
+     "ci95": [
+      -0.10682489731902621,
+      -0.05066433539536023
+     ],
+     "decision": "lower"
+    },
+    "JIT20": {
+     "flows": 585,
+     "macro_f1": 0.9085336896801188,
+     "accuracy": 0.9094017094017094,
+     "recall": {
+      "youtube": 0.9900497512437811,
+      "google-drive": 0.875,
+      "google-docs": 0.775,
+      "spotify": 0.7718120805369127,
+      "discord": 0.9806451612903225
+     },
+     "confusion": [
+      [
+       199,
+       0,
+       0,
+       2,
+       0
+      ],
+      [
+       5,
+       35,
+       0,
+       0,
+       0
+      ],
+      [
+       9,
+       0,
+       31,
+       0,
+       0
+      ],
+      [
+       34,
+       0,
+       0,
+       115,
+       0
+      ],
+      [
+       2,
+       0,
+       0,
+       1,
+       152
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.8,
+      "after": 0.6551724137931034
+     },
+     "diff": -0.09031484382187993,
+     "ci95": [
+      -0.12269561166286147,
+      -0.06483635908281285
+     ],
+     "decision": "lower"
+    }
+   }
+  },
+  "auxiliary: L checkpoint + LR": {
+   "chosen": {
+    "C": 0.01,
+    "class_weight": "balanced"
+   },
+   "groups": {
+    "BASE-test": {
+     "flows": 591,
+     "macro_f1": 0.9929773797676958,
+     "accuracy": 0.9949238578680203,
+     "recall": {
+      "youtube": 0.9852216748768473,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 1.0,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       200,
+       0,
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       152,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       156
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 1.0
+     }
+    },
+    "RTT20": {
+     "flows": 578,
+     "macro_f1": 0.9946488055581992,
+     "accuracy": 0.9948096885813149,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 0.975,
+      "google-docs": 1.0,
+      "spotify": 0.9869281045751634,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       198,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       39,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       2,
+       0,
+       0,
+       151,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       147
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9841269841269841,
+      "after": 1.0
+     },
+     "diff": 0.0016714257905033891,
+     "ci95": [
+      -0.008483156662890762,
+      0.01188699915699877
+     ]
+    },
+    "RTT50": {
+     "flows": 587,
+     "macro_f1": 0.984548493749325,
+     "accuracy": 0.9914821124361158,
+     "recall": {
+      "youtube": 1.0,
+      "google-drive": 0.925,
+      "google-docs": 0.975,
+      "spotify": 0.9932885906040269,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       199,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       37,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       39,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       148,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       159
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9917355371900827,
+      "after": 1.0
+     },
+     "diff": -0.008428886018370885,
+     "ci95": [
+      -0.02231320312050421,
+      0.0036584231755253517
+     ]
+    },
+    "RTT100": {
+     "flows": 577,
+     "macro_f1": 0.9778468354587492,
+     "accuracy": 0.9861351819757366,
+     "recall": {
+      "youtube": 0.9896373056994818,
+      "google-drive": 1.0,
+      "google-docs": 0.975,
+      "spotify": 0.9662162162162162,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       191,
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       39,
+       0,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       143,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       156
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9752066115702479,
+      "after": 0.9259259259259259
+     },
+     "diff": -0.01513054430894667,
+     "ci95": [
+      -0.03171995945376119,
+      0.002241156713767335
+     ]
+    },
+    "RTT200": {
+     "flows": 572,
+     "macro_f1": 0.8677221573770885,
+     "accuracy": 0.9265734265734266,
+     "recall": {
+      "youtube": 0.9901960784313726,
+      "google-drive": 0.95,
+      "google-docs": 0.55,
+      "spotify": 0.8611111111111112,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       202,
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       2,
+       38,
+       0,
+       0,
+       0
+      ],
+      [
+       16,
+       2,
+       22,
+       0,
+       0
+      ],
+      [
+       1,
+       19,
+       0,
+       124,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       144
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.8888888888888888,
+      "after": 0.7407407407407407
+     },
+     "diff": -0.12525522239060738,
+     "ci95": [
+      -0.16102878939054138,
+      -0.09406544417977372
+     ]
+    },
+    "BW20": {
+     "flows": 596,
+     "macro_f1": 0.9834422013629934,
+     "accuracy": 0.9865771812080537,
+     "recall": {
+      "youtube": 0.9753694581280788,
+      "google-drive": 1.0,
+      "google-docs": 0.95,
+      "spotify": 0.9934640522875817,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       198,
+       0,
+       2,
+       3,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       2,
+       0,
+       38,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       152,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       160
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.992,
+      "after": 1.0
+     },
+     "diff": -0.009535178404702416,
+     "ci95": [
+      -0.023718762535685008,
+      0.004342167796328796
+     ]
+    },
+    "BW5": {
+     "flows": 640,
+     "macro_f1": 0.9553787586887166,
+     "accuracy": 0.9671875,
+     "recall": {
+      "youtube": 0.92,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.9934640522875817,
+      "discord": 0.9890710382513661
+     },
+     "confusion": [
+      [
+       207,
+       13,
+       0,
+       5,
+       0
+      ],
+      [
+       0,
+       39,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       152,
+       0
+      ],
+      [
+       2,
+       0,
+       0,
+       0,
+       181
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9920634920634921,
+      "after": 1.0
+     },
+     "diff": -0.037598621078979266,
+     "ci95": [
+      -0.056344923001264785,
+      -0.019380086675992156
+     ]
+    },
+    "BW1": {
+     "flows": 559,
+     "macro_f1": 0.7975744822958937,
+     "accuracy": 0.8372093023255814,
+     "recall": {
+      "youtube": 0.8527918781725888,
+      "google-drive": 0.8974358974358975,
+      "google-docs": 0.4,
+      "spotify": 0.864406779661017,
+      "discord": 0.9056603773584906
+     },
+     "confusion": [
+      [
+       168,
+       11,
+       0,
+       18,
+       0
+      ],
+      [
+       4,
+       35,
+       0,
+       0,
+       0
+      ],
+      [
+       24,
+       0,
+       16,
+       0,
+       0
+      ],
+      [
+       21,
+       3,
+       0,
+       153,
+       0
+      ],
+      [
+       8,
+       0,
+       0,
+       2,
+       96
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.8661971830985915,
+      "after": 0.8571428571428571
+     },
+     "diff": -0.19540289747180217,
+     "ci95": [
+      -0.2364575437289043,
+      -0.15722576723301934
+     ]
+    },
+    "LOSS1": {
+     "flows": 577,
+     "macro_f1": 0.9766308114532188,
+     "accuracy": 0.9861351819757366,
+     "recall": {
+      "youtube": 0.9950248756218906,
+      "google-drive": 0.975,
+      "google-docs": 0.875,
+      "spotify": 1.0,
+      "discord": 0.9937106918238994
+     },
+     "confusion": [
+      [
+       200,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       39,
+       0,
+       0,
+       0
+      ],
+      [
+       4,
+       1,
+       35,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       137,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1,
+       158
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 1.0
+     },
+     "diff": -0.016346568314477006,
+     "ci95": [
+      -0.035339166114394874,
+      -0.0003292356313291611
+     ]
+    },
+    "LOSS5": {
+     "flows": 595,
+     "macro_f1": 0.8861777908551787,
+     "accuracy": 0.9327731092436975,
+     "recall": {
+      "youtube": 0.9230769230769231,
+      "google-drive": 0.875,
+      "google-docs": 0.65,
+      "spotify": 0.9847328244274809,
+      "discord": 0.9877300613496932
+     },
+     "confusion": [
+      [
+       204,
+       10,
+       2,
+       5,
+       0
+      ],
+      [
+       5,
+       35,
+       0,
+       0,
+       0
+      ],
+      [
+       9,
+       5,
+       26,
+       0,
+       0
+      ],
+      [
+       2,
+       0,
+       0,
+       129,
+       0
+      ],
+      [
+       2,
+       0,
+       0,
+       0,
+       161
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9807692307692307,
+      "after": 1.0
+     },
+     "diff": -0.10679958891251717,
+     "ci95": [
+      -0.14550183670740413,
+      -0.07030385396404501
+     ]
+    },
+    "JIT5": {
+     "flows": 578,
+     "macro_f1": 0.9935222983138395,
+     "accuracy": 0.9930795847750865,
+     "recall": {
+      "youtube": 0.9853658536585366,
+      "google-drive": 1.0,
+      "google-docs": 1.0,
+      "spotify": 0.9931506849315068,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       202,
+       0,
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       40,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       145,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       147
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 0.9915966386554622,
+      "after": 1.0
+     },
+     "diff": 0.0005449185461436912,
+     "ci95": [
+      -0.01049631849522413,
+      0.011477855955089891
+     ]
+    },
+    "JIT20": {
+     "flows": 585,
+     "macro_f1": 0.9851700538474899,
+     "accuracy": 0.9897435897435898,
+     "recall": {
+      "youtube": 0.9900497512437811,
+      "google-drive": 0.9,
+      "google-docs": 1.0,
+      "spotify": 1.0,
+      "discord": 1.0
+     },
+     "confusion": [
+      [
+       199,
+       0,
+       0,
+       2,
+       0
+      ],
+      [
+       4,
+       36,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       149,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       155
+      ]
+     ],
+     "spotify_recall_split": {
+      "before": 1.0,
+      "after": 1.0
+     },
+     "diff": -0.007807325920205943,
+     "ci95": [
+      -0.023670716155748426,
+      0.00649068778708271
+     ]
+    }
+   }
+  }
+ }
+}
